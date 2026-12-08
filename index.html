@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanessa Decembre</title>
-<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type on a mostly white page, with a portrait photo and aqua, coral, yellow and blue accents.">
+<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type on a mostly white page, with sketch-style drawings of her and aqua, coral, yellow and blue accents.">
 <meta name="description" content="Vanessa Decembre is a product, strategy and operations leader in San Francisco who takes products from dev-complete to in-market.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,17 +12,17 @@
 <style>
 /* VOICE: warm, first person, modern and confident.
    IDEA: a winding path. Her career zigzags between research, product, strategy and operations, and that is the point.
-   PICTURE: her own portrait in the hero, framed by soft colour shapes; a wavy horizontal timeline colored by lens.
+   PICTURE: sketch-style drawings made from her photos, each on a different accent colour; a wavy horizontal timeline colored by lens.
    COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral, sun and cobalt as supporting accents. Manrope.
    LAYOUT: sticky nav, hero with photo, About with photos, Work carousel, Path, Projects carousel, compact Mentorship, Connect. */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
   --aqua:#85ced1;--aqua-2:light-dark(#d9f0f1,#16393c);--aqua-deep:light-dark(#1d6f74,#85ced1);
   --ink-c:#0d2b2e;--coral:#ff6f59;--sun:#f6c445;--cobalt:#3a55e0;
   --t-aqua:light-dark(#e3f4f5,#16393c);--t-coral:light-dark(#ffe9e4,#3d2522);--t-sun:light-dark(#fdf3d3,#3a321a);--t-cobalt:light-dark(#e6eafd,#1e2650);
   --bg:light-dark(#ffffff,#0b1f21);--card:light-dark(#f7f8f8,#123033);--ink:light-dark(#0d2b2e,#e8f4f4);
   --ink2:light-dark(#3d5558,#b5cccd);--ink3:light-dark(#6a8083,#87a1a3);--line:light-dark(#d5e8e9,#22474a);
   --sans:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -59,12 +59,12 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
 .hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:30px}
-.portrait{position:relative;max-width:440px;justify-self:end;width:100%;padding:0 24px 24px 0}
-.portrait::before{content:"";position:absolute;right:0;bottom:0;width:78%;height:82%;border-radius:32px;background:var(--aqua)}
-.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px}
-.portrait .s1{position:absolute;left:-18px;top:14%;width:56px;height:56px;border-radius:50%;background:var(--sun)}
-.portrait .s2{position:absolute;right:-6px;top:-10px;width:30px;height:30px;border-radius:50%;background:var(--coral)}
-.portrait .badge{position:absolute;left:-14px;bottom:44px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px}
+.portrait{position:relative;max-width:460px;justify-self:end;width:100%;aspect-ratio:1/1;display:flex;align-items:flex-end;justify-content:center}
+.portrait::before{content:"";position:absolute;left:8%;right:8%;top:6%;bottom:0;border-radius:50% 50% 28px 28px;background:var(--aqua)}
+.portrait img{position:relative;display:block;width:100%;height:auto}
+.portrait .s1{position:absolute;left:0;top:18%;width:54px;height:54px;border-radius:50%;background:var(--sun)}
+.portrait .s2{position:absolute;right:4%;top:4%;width:28px;height:28px;border-radius:50%;background:var(--coral)}
+.portrait .badge{position:absolute;left:0;bottom:36px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px}
 .portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink);color:var(--bg);border:2px solid var(--ink)}
@@ -85,8 +85,13 @@ section+section{border-top:1px solid var(--line)}
 .facts li::before{content:"";position:absolute;left:0;top:20px;width:12px;height:12px;border-radius:50%;background:var(--aqua)}
 .facts li:nth-child(4n+2)::before{background:var(--coral)}.facts li:nth-child(4n+3)::before{background:var(--sun)}.facts li:nth-child(4n)::before{background:var(--cobalt)}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
-.pics img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block}
-.pics img:nth-child(2){margin-top:28px}
+.pics figure{margin:0;border-radius:24px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--t-coral)}
+.pics figure:nth-child(2){background:var(--t-sun);margin-top:28px}
+.pics img{width:auto;height:92%;max-width:100%;object-fit:contain;display:block}
+.sk{display:block;height:auto}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--t-cobalt);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.avatar img{width:100%;height:auto}
+.connect .avatar{margin:0 auto 20px;width:132px;height:132px;background:var(--aqua)}
 .linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
 .homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
 .home{flex:0 0 230px;scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--aqua);border-radius:20px;padding:20px 22px}
@@ -236,7 +241,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </div>
   <figure class="portrait" style="margin:0">
     <span class="s1"></span><span class="s2"></span>
-    <img src="images/hero.jpg" alt="Vanessa smiling at an outdoor café table in San Francisco" width="1000" height="1333">
+    <img src="images/sketch-hero.webp" alt="Sketch-style drawing of Vanessa smiling, arms resting on a table" width="800" height="744">
     <span class="badge">Open to new roles</span>
   </figure>
 </div></div>
@@ -248,15 +253,14 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <p class="sub">The person behind the launch plans.</p>
   <div class="hello">
     <div class="read">
-      <p>I studied sociology and African American studies at Harvard, and I never really stopped. I'm still the person watching how people actually work, shop and stay in touch, and asking why. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends.</p>
-      <p>I work in English and French, with working Haitian Creole. In 2025 that came full circle: I spent much of the year helping launch financial products for people in Northern Haiti, building a local team and an agent network from nothing.</p>
+      <p>I studied sociology and African American studies at Harvard, and I never really stopped. I'm still the person watching how people actually work, shop and stay in touch, and asking why. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
       <p>Outside of work, I build things. Orbit started because job hunting made me realize how many people in my life I'd lost track of. Facet started because I don't think anyone is just one style. <span class="guess">When I'm not building, you'll find me cooking for friends, reading, or wandering a new neighborhood.</span></p>
       <p>The thread through all of it: I like turning messy, human problems into systems that make life a bit easier.</p>
     </div>
     <div>
       <div class="pics">
-        <img src="images/laugh.jpg" alt="Vanessa laughing at dinner with friends" loading="lazy" width="700" height="933">
-        <img src="images/mirror.jpg" alt="Vanessa in a mirror selfie at home" loading="lazy" width="700" height="933">
+        <figure><img src="images/sketch-smile.webp" alt="Sketch-style drawing of Vanessa smiling at dinner" loading="lazy" width="600" height="749"></figure>
+        <figure><img src="images/sketch-mirror.webp" alt="Sketch-style drawing of Vanessa in a mirror selfie" loading="lazy" width="420" height="1257"></figure>
       </div>
       <ul class="facts">
         <li>Sociologist by training, operator by trade.</li>
@@ -271,13 +275,6 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     </div>
   </div>
 
-  <p class="label">Places I've called home</p>
-  <div class="homes">
-    <div class="home"><b>Cambridge &amp; Boston</b><span class="guess">2012 – 2020</span><p>Harvard, then four years at Accenture.</p></div>
-    <div class="home"><b>Philadelphia</b><span class="guess">2020 – 2022</span><p>Wharton MBA, focused on consumer behavior.</p></div>
-    <div class="home"><b>San Francisco</b><span>2022 – now</span><p>Uber, Salesforce, Nclusion. Home base.</p></div>
-    <div class="home"><b>Northern Haiti</b><span>2025</span><p>Launching financial products on the ground.</p></div>
-  </div>
 </div></section>
 
 
@@ -442,6 +439,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <section id="mentorship"><div class="wrap">
   <div class="mbox">
     <div>
+      <div class="avatar"><img src="images/sketch-selfie.webp" alt="Sketch-style drawing of Vanessa smiling" loading="lazy" width="360" height="450"></div>
       <span class="eyebrow" style="background:var(--bg)">Mentorship</span>
       <h2>Pay it forward</h2>
       <p class="sub">People were generous with their time when I was figuring out my path. Send me a short note on who you are and what you're working through, and come with one or two specific questions.</p>
@@ -461,6 +459,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <!-- CONNECT -->
 <section id="connect" class="connect"><div class="wrap">
+  <div class="avatar"><img src="images/sketch-laugh.webp" alt="Sketch-style drawing of Vanessa laughing" loading="lazy" width="360" height="450"></div>
   <span class="eyebrow">Let's connect</span>
   <h2>Let's build something<i>.</i></h2>
   <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I'm also always up for a good conversation about launches, operating well, <span class="guess">Haiti, style, or a book you can't stop recommending</span>.</p>
