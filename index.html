@@ -92,6 +92,11 @@ section+section{border-top:1px solid var(--line)}
 .avatar{width:112px;height:112px;border-radius:50%;background:var(--t-cobalt);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
 .avatar img{width:100%;height:auto}
 .connect .avatar{margin:0 auto 20px;width:132px;height:132px;background:var(--aqua)}
+.loves{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.love{background:var(--c);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
+a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
+.love b{display:block;font-size:16px}
+.love span{font-size:14px;color:var(--ink2)}
 .linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
 .homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
 .home{flex:0 0 230px;scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--aqua);border-radius:20px;padding:20px 22px}
@@ -253,28 +258,24 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <p class="sub">The person behind the launch plans.</p>
   <div class="hello">
     <div class="read">
-      <p>I studied sociology and African American studies at Harvard, and I never really stopped. I'm still the person watching how people actually work, shop and stay in touch, and asking why. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
-      <p>Outside of work, I build things. Orbit started because job hunting made me realize how many people in my life I'd lost track of. Facet started because I don't think anyone is just one style. <span class="guess">When I'm not building, you'll find me cooking for friends, reading, or wandering a new neighborhood.</span></p>
-      <p>The thread through all of it: I like turning messy, human problems into systems that make life a bit easier.</p>
+      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and to earn a master's degree. That path taught me early how much it matters when someone opens a door, and how much you can figure out when nobody hands you the map.</p>
+      <p>I studied sociology and African American studies at Harvard because I love people and I'm endlessly curious about what makes them tick. I still am. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
+      <p>I also have a love for adventure. I travel solo often, to discover new places and the people who live there. Most of my best stories, and a lot of my best ideas, start that way.</p>
     </div>
     <div>
       <div class="pics">
         <figure><img src="images/sketch-smile.webp" alt="Sketch-style drawing of Vanessa smiling at dinner" loading="lazy" width="600" height="749"></figure>
         <figure><img src="images/sketch-mirror.webp" alt="Sketch-style drawing of Vanessa in a mirror selfie" loading="lazy" width="420" height="1257"></figure>
       </div>
-      <ul class="facts">
-        <li>Sociologist by training, operator by trade.</li>
-        <li>Speaks English and French, and gets by in Haitian Creole.</li>
-        <li>Believes "done" should be defined before anyone starts.</li>
-        <li>Thinks your closet should dress the life you actually live.</li>
-        <li class="more" hidden>Has built two web tools on her own time, both still live on this site.</li>
-        <li class="more" hidden>Once helped grow a network from zero to about 200 agents in a new market.</li>
-        <li class="more" hidden><span class="guess">First in her family to go to college.</span></li>
-      </ul>
-      <button class="linkbtn" id="moreBtn" aria-expanded="false">Show more</button>
+      <p class="label" style="margin:8px 0 12px">What I love outside of work</p>
+      <div class="loves">
+        <div class="love" style="--c:var(--t-aqua)"><b>Music</b><span class="guess">Always on, always discovering.</span></div>
+        <div class="love" style="--c:var(--t-coral)"><b>Drawing</b><span class="guess">How I slow down and see.</span></div>
+        <a class="love" style="--c:var(--t-sun)" href="https://substack.com/" target="_blank" rel="noopener"><b>Writing ↗</b><span>Essays on my <span class="guess">Substack</span>.</span></a>
+        <div class="love" style="--c:var(--t-cobalt)"><b>Solo travel</b><span>New places, new people.</span></div>
+      </div>
     </div>
   </div>
-
 </div></section>
 
 
@@ -449,7 +450,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <ul class="topics">
         <li class="lp"><b>Consulting to tech</b>Making the move into product, strategy or ops.</li>
         <li class="ls"><b>Chief of Staff &amp; BizOps</b>What the role is and how to land one.</li>
-        <li class="lr"><b>MBA questions</b>Whether to go, and how to use it<span class="guess">, especially for first-gen students</span>.</li>
+        <li class="lr"><b>MBA questions</b>Whether to go, and how to use it, especially for first-gen students.</li>
         <li class="lo"><b>New markets</b>Launching where no playbook exists yet.</li>
       </ul>
       <p class="how"><span class="guess">I hold a few 30-minute calls each month</span> and reply to every note.</p>
@@ -480,13 +481,6 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <script>
 {
-  const b = document.getElementById('moreBtn');
-  b.addEventListener('click', () => {
-    const open = b.getAttribute('aria-expanded') === 'true';
-    document.querySelectorAll('.facts .more').forEach(li => li.hidden = open);
-    b.setAttribute('aria-expanded', String(!open));
-    b.textContent = open ? 'Show more' : 'Show less';
-  });
 
   const carousel = (cid, pid, nid, did) => {
     const car = document.getElementById(cid);
