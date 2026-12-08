@@ -4,152 +4,195 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanessa Decembre</title>
-<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with selected case studies and a career timeline, two side projects, and a mentorship and contact section. Warm paper background, deep blue bands, coral accents and a hand-drawn map of rings showing the places she has called home.">
+<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type with soft aqua fields, deep ink text and coral accents.">
 <meta name="description" content="Vanessa Decembre is a product, strategy and operations leader in San Francisco who takes products from dev-complete to in-market.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: warm, first person, a little wry; a living room more than a résumé.
-   IDEA: her own Orbit tool. She sits at the centre; places and work sit on rings around her.
-   PICTURE: an SVG orbit map in the hero, with the cities she has lived in as dots on rings.
-   COLOUR and TYPE: paper #f6f1e9, deep blue #14213d bands, coral #e4572e accent. Young Serif + Inter Tight.
-   LAYOUT: sticky nav, hero with map, then Hello, Work, Projects, Mentorship, Connect; one column of reading width. */
+/* VOICE: warm, first person, modern and confident.
+   IDEA: a winding path. Her career zigzags between research, product, strategy and operations, and that is the point.
+   PICTURE: an orbit map in the hero, and a wavy horizontal timeline whose stops are colored by lens.
+   COLOUR and TYPE: Pantone 2027 Aqua Splash #85CED1 as the dominant field, deep ink #0d2b2e, coral #ff6f59 accent. Manrope throughout.
+   LAYOUT: sticky nav, aqua hero, Hello, What I do with a work carousel and the path timeline, Projects, Mentorship on ink, Connect on aqua. */
 :root{color-scheme:light dark;
-  --bg:light-dark(#f6f1e9,#10172b);--card:light-dark(#fffdf9,#18213a);--ink:light-dark(#1b1f2a,#eef0f5);
-  --ink2:light-dark(#4b5060,#b9bfcd);--ink3:light-dark(#7b7f8c,#8a91a3);--line:light-dark(#e3dbcd,#2a3552);
-  --deep:#14213d;--deep2:#1f3159;--coral:#e4572e;--coral-soft:light-dark(#fbe3da,#3a2530);
-  --serif:"Young Serif",Georgia,serif;--sans:"Inter Tight",-apple-system,"Segoe UI",Roboto,sans-serif}
+  --aqua:#85ced1;--aqua-2:light-dark(#d9f0f1,#16393c);--aqua-deep:light-dark(#1d6f74,#85ced1);
+  --ink-c:#0d2b2e;--coral:#ff6f59;
+  --bg:light-dark(#ffffff,#0b1f21);--card:light-dark(#f3fafa,#123033);--ink:light-dark(#0d2b2e,#e8f4f4);
+  --ink2:light-dark(#3d5558,#b5cccd);--ink3:light-dark(#6a8083,#87a1a3);--line:light-dark(#d5e8e9,#22474a);
+  --sans:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-color:var(--coral);text-underline-offset:3px}
-a:hover{color:var(--coral)}
-:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
+a:hover{color:var(--aqua-deep)}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
 .read{max-width:680px}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,5vw,46px);margin-bottom:12px}
-h3{font-size:22px;line-height:1.25}
+h1,h2,h3{font-family:var(--sans);font-weight:800;line-height:1.08;letter-spacing:-0.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+h3{font-size:21px;font-weight:700;line-height:1.25;letter-spacing:-0.01em}
 p{margin:0 0 16px}
-.sub{color:var(--ink2);font-size:19px;margin-bottom:36px;max-width:620px}
-.mark{color:var(--coral);font-family:var(--serif);font-size:22px;display:block;margin-bottom:10px}
+.sub{color:var(--ink2);font-size:19px;margin-bottom:40px;max-width:640px}
+.h3big{font-size:28px;margin-bottom:8px}
+.subsm{color:var(--ink2);margin-bottom:24px;max-width:640px}
 
 /* guesses: highlighted only in the preview */
-.preview .guess{background:#fff2a8;color:#1b1f2a;border-bottom:2px dashed #c9a400;padding:0 2px}
+.preview .guess{background:#fff2a8;color:#0d2b2e;border-bottom:2px dashed #c9a400;padding:0 2px}
 .banner{display:none}
-.preview .banner{display:block;background:#fff2a8;color:#1b1f2a;font-size:14px;text-align:center;padding:8px 16px}
+.preview .banner{display:block;background:#fff2a8;color:#0d2b2e;font-size:14px;text-align:center;padding:8px 16px;margin:0}
 
 /* nav */
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;gap:20px;height:60px}
-.brand{font-family:var(--serif);font-size:19px;text-decoration:none;flex:none}
-nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
-nav ul a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink2);white-space:nowrap;display:block;padding:10px 0}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font-weight:800;font-size:18px;text-decoration:none;flex:none;letter-spacing:-0.01em}
+.brand i{font-style:normal;color:var(--coral)}
+nav ul{display:flex;gap:6px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+nav ul li{flex:none}
+nav ul a{text-decoration:none;font-size:15px;font-weight:600;color:var(--ink2);white-space:nowrap;display:block;padding:9px 14px;border-radius:999px}
+nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 
 /* hero */
-.hero{background:var(--deep);color:#f3efe7;padding:clamp(40px,6vw,88px) 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(44px,7vw,76px);line-height:1.02;margin-bottom:20px}
-.hero .lede{font-size:20px;color:#c9cfdd;max-width:520px;margin-bottom:28px}
+.hero{background:var(--aqua);color:var(--ink-c);padding:clamp(44px,7vw,104px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
+.hero .lede{font-size:21px;font-weight:500;color:#1d4246;max-width:540px;margin-bottom:30px}
 .hero .orbit{width:100%;height:auto;display:block}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;background:var(--coral);color:#fff;border:1.5px solid var(--coral)}
-.btn:hover{color:#fff;filter:brightness(1.08)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink-c);color:#fff;border:2px solid var(--ink-c)}
+.btn:hover{color:#fff;background:#174246}
 .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
-.btn.ghost:hover{color:var(--coral)}
-.hero .btn.ghost{color:#f3efe7}
-.socials{display:flex;gap:18px;margin-top:22px;font-size:15px;color:#c9cfdd}
+.btn.ghost:hover{background:rgba(13,43,46,.08);color:inherit}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#1b0f0c}
+.socials{display:flex;gap:20px;margin-top:24px;font-size:15px;font-weight:600}
 
-section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
+section{padding:clamp(60px,8vw,112px) 0}
+section+section{border-top:1px solid var(--line)}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--aqua-deep);background:var(--aqua-2);padding:4px 12px;border-radius:999px;margin-bottom:16px}
 
 /* hello */
 .hello{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
 .facts{list-style:none;padding:0;margin:0}
-.facts li{padding:12px 0 12px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px;color:var(--ink2)}
-.facts li::before{content:"✦";position:absolute;left:0;color:var(--coral);font-size:13px;top:15px}
-.more[hidden]{display:none}
-.linkbtn{background:none;border:0;color:var(--coral);font:600 15px var(--sans);padding:12px 0;cursor:pointer}
-.homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:40px}
-.home{flex:0 0 220px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.home b{font-family:var(--serif);font-weight:400;font-size:21px;display:block}
+.facts li{padding:13px 0 13px 30px;border-bottom:1px solid var(--line);position:relative;font-size:16px;color:var(--ink2)}
+.facts li::before{content:"";position:absolute;left:0;top:20px;width:12px;height:12px;border-radius:50%;background:var(--aqua)}
+.linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
+.homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
+.home{flex:0 0 230px;scroll-snap-align:start;background:var(--card);border-radius:20px;padding:20px 22px}
+.home b{font-weight:800;font-size:19px;display:block}
 .home span{font-size:14px;color:var(--ink3)}
 .home p{font-size:15px;color:var(--ink2);margin:8px 0 0}
-.label{font-size:15px;font-weight:600;color:var(--ink);margin:40px 0 0}
+.label{font-size:15px;font-weight:700;margin:48px 0 0}
 
 /* work */
-.pos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 48px}
-.pill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.pill h3{margin-bottom:8px}
+.pos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 40px}
+.pill{background:var(--card);border-radius:20px;padding:24px}
+.pill h3{margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.pill h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:56px}
-.stat{background:var(--card);padding:20px}
-.stat b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,34px);display:block;color:var(--coral);white-space:nowrap}
-.stat span{font-size:14px;color:var(--ink2)}
-.cases{display:grid;gap:14px}
-.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
-.case .meta{font-size:14px;color:var(--ink3);margin-bottom:6px}
-.case h3{margin-bottom:10px}
+.lp{--c:#1d6f74}.ls{--c:var(--coral)}.lo{--c:#0d2b2e}.lr{--c:#a7b8ba}
+:root .lp{--c:light-dark(#1d6f74,#85ced1)}:root .lo{--c:light-dark(#0d2b2e,#e8f4f4)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:72px}
+.stat{background:var(--aqua);color:var(--ink-c);border-radius:20px;padding:22px}
+.stat b{font-weight:800;font-size:clamp(28px,3.6vw,40px);letter-spacing:-0.03em;display:block;white-space:nowrap;line-height:1.1}
+.stat span{font-size:14px;font-weight:500}
+
+/* carousel */
+.carhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 20px var(--sans);cursor:pointer}
+.arrows button:hover{background:var(--ink);color:var(--bg)}
+.arrows button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;padding:2px 2px 16px;align-items:flex-start;scrollbar-width:thin}
+.car>.case{min-width:0;flex:0 0 min(440px,86%);scroll-snap-align:start}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.dots button[aria-current=true]{background:var(--coral);width:26px;border-radius:999px}
+.case{background:var(--card);border-radius:22px;padding:26px 28px}
+.case .meta{font-size:14px;font-weight:600;color:var(--ink3);margin-bottom:8px}
+.case h3{margin-bottom:12px}
 .case p,.case li{color:var(--ink2);font-size:16px}
 .case .result{color:var(--ink);margin:0}
-.case .result strong{color:var(--coral)}
-details summary{cursor:pointer;color:var(--coral);font-weight:600;font-size:15px;padding:10px 0 0;list-style:none}
+.case .result strong{color:var(--aqua-deep)}
+details summary{cursor:pointer;color:var(--aqua-deep);font-weight:700;font-size:15px;padding:12px 0 0;list-style:none}
 details summary::-webkit-details-marker{display:none}
+details summary::after{content:" +"}details[open] summary::after{content:" −"}
 details[open] summary{margin-bottom:10px}
 .case h4{font-size:15px;margin:16px 0 4px}
 .case ul{padding-left:20px;margin:0 0 12px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--coral-soft);color:var(--ink)}
-.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
-.timeline li{position:relative;padding:0 0 28px 28px}
-.timeline li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--coral)}
-.timeline .when{font-size:14px;color:var(--ink3);white-space:nowrap}
-.timeline h3{font-size:20px;margin:2px 0}
-.timeline .title{font-size:15px;color:var(--ink2);margin:0 0 6px}
-.timeline p{font-size:15px;color:var(--ink2);margin:0}
-.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:64px}
+.tag{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+
+/* path timeline */
+.path{margin-top:80px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;font-weight:600;color:var(--ink2);margin-bottom:8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.track-wrap{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px;scrollbar-width:thin}
+.track{position:relative;width:1560px}
+.stops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,260px)}
+.track svg{position:absolute;left:0;top:0;width:1560px;height:110px;pointer-events:none}
+.stop{scroll-snap-align:start;padding:0 18px}
+.stop .pin{height:110px;position:relative}
+.stop .dot{position:absolute;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--bg);border:5px solid var(--ink)}
+.stop.up .dot{top:12px}.stop.down .dot{top:72px}
+.stop .when{font-size:14px;font-weight:700;color:var(--coral);white-space:nowrap}
+.stop h3{font-size:20px;margin:2px 0}
+.stop .role{font-size:14px;font-weight:600;color:var(--ink3);margin:0 0 8px}
+.stop .lens{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.stop .lens span{font-size:12px;font-weight:700;padding:3px 10px 3px 8px;border-radius:999px;background:var(--card);display:inline-flex;align-items:center;gap:5px}
+.stop .lens span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.stop p{font-size:15px;color:var(--ink2);margin:0}
+.carry{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.carry blockquote{margin:0;font-size:clamp(22px,2.6vw,28px);font-weight:700;letter-spacing:-0.02em;line-height:1.3}
 
 /* projects */
 .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.status{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--coral-soft);color:var(--ink);margin-bottom:10px}
-.go{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-weight:600;font-size:15px}
+.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--aqua);color:var(--ink-c);margin-bottom:12px}
+.go{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-weight:700;font-size:15px}
 
 /* mentorship */
-.mentor{background:var(--deep);color:#f3efe7;border-top:0}
-.mentor .sub,.mentor p{color:#c9cfdd}
-.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0 36px}
-.offer div{border:1px solid var(--deep2);background:#182848;border-radius:16px;padding:20px 22px}
+.mentor{background:var(--ink-c);color:#e8f4f4;border-top:0}
+.mentor .sub,.mentor p{color:#b5cccd}
+.mentor .eyebrow{background:#16393c;color:var(--aqua)}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 40px}
+.offer div{background:#123a3d;border-radius:20px;padding:22px 24px}
 .offer h3{color:#fff;font-size:20px;margin-bottom:6px}
 .offer p{font-size:15px;margin:0}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 32px;display:grid;gap:10px}
-.steps li{counter-increment:s;padding-left:40px;position:relative;color:#c9cfdd}
-.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;font-size:14px;font-weight:600;display:grid;place-items:center}
-.mentor .guess{color:#1b1f2a}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 32px;display:grid;gap:12px}
+.steps li{counter-increment:s;padding-left:42px;position:relative;color:#b5cccd}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--aqua);color:var(--ink-c);font-size:14px;font-weight:800;display:grid;place-items:center}
+.mentor .guess{color:#0d2b2e}
+.mentor .btn{background:var(--aqua);border-color:var(--aqua);color:var(--ink-c)}
 
 /* connect */
+.connect{background:var(--aqua);color:var(--ink-c);border-top:0}
 .connect .wrap{text-align:center}
-.connect .sub{margin-left:auto;margin-right:auto}
+.connect .sub{margin-left:auto;margin-right:auto;color:#1d4246}
 .connect .btns{justify-content:center}
-.addr{font-size:15px;color:var(--ink3);margin-top:14px}
-footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink3);font-size:14px}
+.connect .eyebrow{background:rgba(255,255,255,.55);color:var(--ink-c)}
+.addr{font-size:15px;font-weight:600;margin-top:16px}
+footer{padding:28px 0 40px;color:var(--ink3);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
+footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 @media (max-width:860px){
-  .hero .wrap,.hello,.two{grid-template-columns:minmax(0,1fr)}
-  .hero .orbit{max-width:420px;margin:0 auto}
+  .hero .wrap,.hello,.carry{grid-template-columns:minmax(0,1fr)}
+  .hero .orbit{max-width:400px;margin:0 auto}
   .pos,.projects,.offer{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:600px){
   .brand{display:none}
-  nav ul{margin-left:0;gap:18px}
-  .case{padding:20px}
+  nav ul{margin-left:0}
+  nav ul a{padding:9px 10px}
+  .case{padding:22px}
 }
 @media (prefers-reduced-motion:no-preference){
   .orbit .spin{animation:spin 90s linear infinite;transform-origin:200px 200px}
   @keyframes spin{to{transform:rotate(360deg)}}
+  .track svg path.draw{stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 2.4s ease}
+  .track.on svg path.draw{stroke-dashoffset:0}
 }
 </style>
 </head>
@@ -157,10 +200,11 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
 <p class="banner">Preview. Text highlighted in yellow is my guess. Please confirm or correct it.</p>
 
 <header><div class="wrap"><nav>
-  <a class="brand" href="#top">Vanessa Decembre</a>
+  <a class="brand" href="#top">Vanessa Decembre<i>.</i></a>
   <ul>
-    <li><a href="#hello">Hello</a></li>
+    <li><a href="#hello">About</a></li>
     <li><a href="#work">Work</a></li>
+    <li><a href="#path">Path</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#mentorship">Mentorship</a></li>
     <li><a href="#connect">Let's connect</a></li>
@@ -171,7 +215,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
 
 <div class="hero"><div class="wrap">
   <div>
-    <h1><span class="guess">Bonjou!</span><br>I'm Vanessa.</h1>
+    <h1>Hi, I'm Vanessa.</h1>
     <p class="lede">I turn ambiguous plans into products people actually use. I lead product, strategy and operations, and I'm happiest where the plan meets the real world.</p>
     <div class="btns">
       <a class="btn" href="#connect">Let's chat</a>
@@ -183,39 +227,33 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
     </div>
   </div>
   <svg class="orbit" viewBox="0 0 400 400" role="img" aria-label="A map of rings with Vanessa at the centre and the places she has lived around her: Cambridge, Philadelphia, San Francisco and Northern Haiti.">
-    <defs>
-      <radialGradient id="g" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#2a4377"/><stop offset="1" stop-color="#14213d"/></radialGradient>
-    </defs>
-    <circle cx="200" cy="200" r="196" fill="url(#g)"/>
-    <g fill="none" stroke="#3c5487" stroke-width="1">
-      <circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="110" stroke-dasharray="3 5"/><circle cx="200" cy="200" r="160"/>
+    <circle cx="200" cy="200" r="196" fill="#0d2b2e"/>
+    <g fill="none" stroke="#2c5a5e" stroke-width="1.2">
+      <circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="110" stroke-dasharray="3 6"/><circle cx="200" cy="200" r="160"/>
     </g>
     <g class="spin">
-      <circle cx="200" cy="40" r="3" fill="#7d93c4"/><circle cx="360" cy="200" r="2.5" fill="#7d93c4"/><circle cx="87" cy="313" r="2.5" fill="#7d93c4"/>
+      <circle cx="200" cy="40" r="3" fill="#85ced1"/><circle cx="360" cy="200" r="2.5" fill="#85ced1"/><circle cx="87" cy="313" r="2.5" fill="#85ced1"/>
     </g>
-    <circle cx="200" cy="200" r="26" fill="#e4572e"/><circle cx="200" cy="200" r="26" fill="none" stroke="#f3efe7" stroke-opacity=".35" stroke-width="8"/>
-    <text x="200" y="206" text-anchor="middle" font-family="Young Serif, Georgia, serif" font-size="17" fill="#fff">VD</text>
-    <g font-family="Inter Tight, sans-serif" font-size="13" fill="#e6e9f1">
-      <circle cx="304" cy="166" r="7" fill="#f3efe7"/><text x="292" y="148" text-anchor="middle">Cambridge</text>
-      <circle cx="283" cy="273" r="7" fill="#f3efe7"/><text x="283" y="298" text-anchor="middle">Philadelphia</text>
-      <circle cx="96" cy="166" r="9" fill="#e4572e"/><text x="96" y="148" text-anchor="middle">San Francisco</text>
-      <circle cx="137" cy="318" r="7" fill="#f3efe7"/><text x="137" y="343" text-anchor="middle">Northern Haiti</text>
-    </g>
-    <g font-family="Inter Tight, sans-serif" font-size="11" fill="#8fa1c9" text-anchor="middle">
-      <text x="200" y="128">home</text><text x="200" y="78">study &amp; work</text>
+    <circle cx="200" cy="200" r="28" fill="#85ced1"/>
+    <text x="200" y="206" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="17" fill="#0d2b2e">VD</text>
+    <g font-family="Manrope, sans-serif" font-weight="600" font-size="13" fill="#e8f4f4">
+      <circle cx="304" cy="166" r="7" fill="#e8f4f4"/><text x="292" y="148" text-anchor="middle">Cambridge</text>
+      <circle cx="283" cy="273" r="7" fill="#e8f4f4"/><text x="283" y="298" text-anchor="middle">Philadelphia</text>
+      <circle cx="96" cy="166" r="9" fill="#ff6f59"/><text x="96" y="148" text-anchor="middle">San Francisco</text>
+      <circle cx="137" cy="318" r="7" fill="#e8f4f4"/><text x="137" y="343" text-anchor="middle">Northern Haiti</text>
     </g>
   </svg>
 </div></div>
 
 <!-- PERSONAL ABOUT -->
 <section id="hello"><div class="wrap">
-  <span class="mark">✦</span>
+  <span class="eyebrow">About</span>
   <h2>A little about me</h2>
   <p class="sub">The person behind the launch plans.</p>
   <div class="hello">
     <div class="read">
       <p>I studied sociology and African American studies at Harvard, and I never really stopped. I'm still the person watching how people actually work, shop and stay in touch, and asking why. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends.</p>
-      <p><span class="guess">I grew up between Haitian and American culture</span>, and I work in English and French, with working Haitian Creole. In 2025 that came full circle: I spent much of the year helping launch financial products for people in Northern Haiti, building a local team and an agent network from nothing.</p>
+      <p>I work in English and French, with working Haitian Creole. In 2025 that came full circle: I spent much of the year helping launch financial products for people in Northern Haiti, building a local team and an agent network from nothing.</p>
       <p>Outside of work, I build things. Orbit started because job hunting made me realize how many people in my life I'd lost track of. Facet started because I don't think anyone is just one style. <span class="guess">When I'm not building, you'll find me cooking for friends, reading, or wandering a new neighborhood.</span></p>
       <p>The thread through all of it: I like turning messy, human problems into systems that make life a bit easier.</p>
     </div>
@@ -242,16 +280,17 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
   </div>
 </div></section>
 
+
 <!-- WORK ABOUT -->
 <section id="work"><div class="wrap">
-  <span class="mark">✦</span>
+  <span class="eyebrow">Work</span>
   <h2>What I do</h2>
   <p class="sub">I'm a product, strategy and operations leader. I take products from dev-complete to in-market, and I build the systems and operating rhythms that make launches stick.</p>
 
   <div class="pos">
-    <div class="pill"><h3>Product</h3><p>Requirements, prioritization and launch. I ship MVPs that do one flow well, and I define what "tested" and "launched" mean before we start.</p></div>
-    <div class="pill"><h3>Strategy</h3><p>Partnerships, deal structuring and market entry. I make the call with the data we have and design it so we can change course.</p></div>
-    <div class="pill"><h3>Operations</h3><p>Operating rhythms, business reviews and KPIs. I turn reviews that argue about data into reviews that make decisions.</p></div>
+    <div class="pill lp"><h3>Product</h3><p>Requirements, prioritization and launch. I ship MVPs that do one flow well, and I define what "tested" and "launched" mean before we start.</p></div>
+    <div class="pill ls"><h3>Strategy</h3><p>Partnerships, deal structuring and market entry. I make the call with the data we have and design it so we can change course.</p></div>
+    <div class="pill lo"><h3>Operations</h3><p>Operating rhythms, business reviews and KPIs. I turn reviews that argue about data into reviews that make decisions.</p></div>
   </div>
 
   <div class="stats">
@@ -261,9 +300,12 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
     <div class="stat"><b>~5%</b><span>sales uplift from a late-quarter recovery plan</span></div>
   </div>
 
-  <h3 style="font-size:28px;margin-bottom:20px">Selected work</h3>
-  <div class="cases">
-    <article class="case">
+  <div class="carhead">
+    <div><h3 class="h3big">Things I've worked on</h3><p class="subsm" style="margin:0">Five projects that show how I operate. Swipe, or use the arrows.</p></div>
+    <div class="arrows"><button id="prev" aria-label="Previous project">←</button><button id="next" aria-label="Next project">→</button></div>
+  </div>
+  <div class="car" id="car" tabindex="0" aria-label="Selected work">
+    <article class="case" tabindex="-1">
       <p class="meta">Nclusion · 0→1 launch · 2025 – present</p>
       <h3>Taking four financial products to market in Northern Haiti</h3>
       <div class="tags" style="margin-bottom:12px"><span class="tag">0→1 launch</span><span class="tag">Go-to-market</span><span class="tag">Fintech</span></div>
@@ -273,7 +315,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
         <p>Alongside the launches, I built a sandbox from scratch. I hired testers, wrote the end-to-end playbook, and made the case that "tested" had to mean happy and unhappy paths. The wallet launch proved it: we caught OTP failures, card-activation friction, and a gap where a scanned ticket could be cashed twice, all before a live customer was touched.</p>
       </details>
     </article>
-    <article class="case">
+    <article class="case" tabindex="-1">
       <p class="meta">Salesforce · Operating rhythm · 2024 – 2025</p>
       <h3>Turning a contentious QBR into a forum for decisions</h3>
       <div class="tags" style="margin-bottom:12px"><span class="tag">Operating rhythm</span><span class="tag">Exec comms</span><span class="tag">Sales ops</span></div>
@@ -283,7 +325,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
         <p>When year-over-year analysis showed we were about $10M behind with a quarter to go, I raised it early and built the recovery plan with product marketing: bundles, rep playbooks and targeted incentive periods.</p>
       </details>
     </article>
-    <article class="case">
+    <article class="case" tabindex="-1">
       <p class="meta">Uber · Partnerships · 2023 – 2024</p>
       <h3>Building an e-bike battery safety program from zero</h3>
       <div class="tags" style="margin-bottom:12px"><span class="tag">Partnerships</span><span class="tag">Deal structuring</span><span class="tag">0→1 program</span></div>
@@ -293,7 +335,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
         <p>Separately, I took a Portland airport shuttle from concept to first ride in under three months.</p>
       </details>
     </article>
-    <article class="case">
+    <article class="case" tabindex="-1">
       <p class="meta">Accenture · Product delivery · 2018 – 2020</p>
       <h3>Shipping a sales enablement tool in half the usual time</h3>
       <div class="tags" style="margin-bottom:12px"><span class="tag">Product management</span><span class="tag">MVP scoping</span></div>
@@ -302,7 +344,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
         <p>I was the product manager replacing a clunky legacy tool for a large pharmaceutical client, leading four to five offshore engineers and client stakeholders. I mapped the customer journey with reps, wrote the requirements, ran standups, and scoped the MVP on one rule: everything on the end-to-end flow ships first; everything else goes to the roadmap.</p>
       </details>
     </article>
-    <article class="case">
+    <article class="case" tabindex="-1">
       <p class="meta">Accenture · Procurement strategy · 2018 – 2020</p>
       <h3>Running vendor selection for MBTA paratransit routing</h3>
       <div class="tags" style="margin-bottom:12px"><span class="tag">Procurement</span><span class="tag">Vendor evaluation</span><span class="tag">Public sector</span></div>
@@ -312,20 +354,33 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
       </details>
     </article>
   </div>
+  </div>
+  <div class="dots" id="dots"></div>
+</div></section>
 
-  <div class="two">
-    <div>
-      <h3 style="font-size:28px;margin-bottom:24px">Career</h3>
-      <ol class="timeline">
-        <li><span class="when">2025 – present</span><h3>Nclusion</h3><p class="title">Product Strategy &amp; Operations, Go-to-Market</p><p>0→1 launches in Haiti, the testing sandbox and product triage, and the prioritization framework across four workstreams.</p></li>
-        <li><span class="when">2024 – 2025</span><h3>Salesforce</h3><p class="title">Chief of Staff to SVP, Sales · Sales Strategy &amp; Operations</p><p>Ran the operating rhythm, executive communications, SQL-driven analysis and contingency planning. Managed one analyst.</p></li>
-        <li><span class="when">2022 – 2024</span><h3>Uber</h3><p class="title">Business Development &amp; Membership Strategy</p><p>Partnership terms for policy and sustainability programs, two 0→1 supply-side programs, and competitive strategy for Uber One.</p></li>
-        <li><span class="when">2016 – 2020</span><h3>Accenture</h3><p class="title">Analyst to Consultant · Boston</p><p>Operations, procurement, analytics and product delivery for public sector, pharma and asset management clients.</p></li>
-        <li><span class="when">2022 · 2016</span><h3>Wharton · Harvard</h3><p class="title">MBA, Applied Consumer Behavior · BA, Sociology &amp; African American Studies</p></li>
+<!-- PATH -->
+<section id="path"><div class="wrap">
+  <span class="eyebrow">Path</span>
+  <h2>A non-linear path, on purpose</h2>
+  <p class="sub">My career zigzags between research, product, strategy and operations. Each move added a lens, and I use all of them now.</p>
+  <div class="legend"><span class="lr">Research</span><span class="lp">Product</span><span class="ls">Strategy</span><span class="lo">Operations</span></div>
+  <div class="track-wrap" tabindex="0" aria-label="Career timeline, scrolls sideways">
+    <div class="track" id="track">
+      <svg viewBox="0 0 1560 110" aria-hidden="true"><path class="draw" d="M0 25 L130 25 C260.0 25 260.0 85 390 85 C520.0 85 520.0 25 650 25 C780.0 25 780.0 85 910 85 C1040.0 85 1040.0 25 1170 25 C1300.0 25 1300.0 85 1430 85 L1560 85" fill="none" stroke="#85ced1" stroke-width="6" stroke-linecap="round"/></svg>
+      <ol class="stops">
+      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when"><span class="guess">2012</span> – 2016</span><h3>Harvard</h3><p class="role">BA, Sociology &amp; African American Studies</p><div class="lens"><span class="lr">Research</span></div><p>Learned to watch how people actually behave, and to ask why.</p></li>
+      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2016 – 2020</span><h3>Accenture</h3><p class="role">Analyst to Consultant · Boston</p><div class="lens"><span class="lp">Product</span><span class="ls">Strategy</span><span class="lo">Ops</span></div><p>Shipped my first product and ran a $55M+ procurement.</p></li>
+      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when">2020 – 2022</span><h3>Wharton</h3><p class="role">MBA, Applied Consumer Behavior</p><div class="lens"><span class="ls">Strategy</span><span class="lr">Research</span></div><p>Stepped back to study why people buy, and what I wanted next.</p></li>
+      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2022 – 2024</span><h3>Uber</h3><p class="role">Business Development &amp; Membership Strategy</p><div class="lens"><span class="ls">Strategy</span></div><p>Structured partnerships and launched two programs from zero.</p></li>
+      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when">2024 – 2025</span><h3>Salesforce</h3><p class="role">Chief of Staff to SVP, Sales</p><div class="lens"><span class="lo">Ops</span></div><p>Ran the operating rhythm of a large sales org.</p></li>
+      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2025 – now</span><h3>Nclusion</h3><p class="role">Product Strategy &amp; Operations, GTM</p><div class="lens"><span class="lp">Product</span><span class="lo">Ops</span></div><p>Put it all together: four 0→1 launches in a new market.</p></li>
       </ol>
     </div>
+  </div>
+  <div class="carry">
+    <blockquote>Sociology taught me to watch people. Consulting taught me to structure the problem. Operations taught me to make it stick.</blockquote>
     <div>
-      <h3 style="font-size:28px;margin-bottom:24px">How I work</h3>
+      <h3 style="margin-bottom:14px">How I work</h3>
       <div class="tags">
         <span class="tag">0→1 launches</span><span class="tag">Operating rhythms &amp; OKRs</span><span class="tag">Executive communications</span>
         <span class="tag">Cross-functional leadership</span><span class="tag">Partnerships &amp; deal structuring</span><span class="tag">Requirements &amp; prioritization</span>
@@ -338,7 +393,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
 
 <!-- PROJECTS -->
 <section id="projects"><div class="wrap">
-  <span class="mark">✦</span>
+  <span class="eyebrow">Projects</span>
   <h2>Things I've built</h2>
   <p class="sub">Two interactive tools I made on my own time, to test product ideas I care about.</p>
   <div class="projects">
@@ -380,7 +435,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
 
 <!-- MENTORSHIP -->
 <section id="mentorship" class="mentor"><div class="wrap">
-  <span class="mark">✦</span>
+  <span class="eyebrow">Mentorship</span>
   <h2>Mentorship</h2>
   <p class="sub">People were generous with their time when I was figuring out my path. I try to pay that forward.</p>
   <div class="offer">
@@ -389,7 +444,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
     <div><h3>MBA questions</h3><p>Whether to go, how to apply, and how to use the two years.<span class="guess"> Especially for first-generation students and students of color.</span></p></div>
     <div><h3>Launching in new markets</h3><p>Taking a product into a market where the playbook doesn't exist yet.</p></div>
   </div>
-  <h3 style="color:#fff;margin-bottom:16px">How it works</h3>
+  <h3 style="color:#fff;margin-bottom:18px">How it works</h3>
   <ol class="steps">
     <li>Send me a short note: who you are, and what you're working through.</li>
     <li><span class="guess">I hold a few 30-minute calls each month</span>, and I'll reply with a time if I can help.</li>
@@ -402,8 +457,8 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
 
 <!-- CONNECT -->
 <section id="connect" class="connect"><div class="wrap">
-  <span class="mark">✦</span>
-  <h2>Let's connect</h2>
+  <span class="eyebrow">Let's connect</span>
+  <h2>Let's build something.</h2>
   <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I'm also always up for a good conversation about launches, operating well, <span class="guess">Haiti, style, or a book you can't stop recommending</span>.</p>
   <div class="btns">
     <a class="btn" href="mailto:vandecembre@gmail.com">Email me</a>
@@ -411,6 +466,7 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
   </div>
   <p class="addr">vandecembre@gmail.com</p>
 </div></section>
+
 
 </main>
 
@@ -428,6 +484,33 @@ footer em{font-family:var(--serif);font-style:normal;color:var(--ink2)}
     b.setAttribute('aria-expanded', String(!open));
     b.textContent = open ? 'Show more' : 'Show less';
   });
+
+  const car = document.getElementById('car');
+  const cards = [...car.children];
+  const dots = document.getElementById('dots');
+  const prev = document.getElementById('prev'), next = document.getElementById('next');
+  dots.innerHTML = cards.map((c, i) => `<button aria-label="Project ${i + 1}"></button>`).join('');
+  const dotBtns = [...dots.children];
+  let cur = 0;
+  const go = i => { i = Math.max(0, Math.min(cards.length - 1, i)); car.scrollTo({ left: cards[i].offsetLeft - car.offsetLeft, behavior: 'smooth' }); };
+  const update = () => {
+    const x = car.scrollLeft;
+    cur = cards.reduce((best, c, i) => Math.abs(c.offsetLeft - car.offsetLeft - x) < Math.abs(cards[best].offsetLeft - car.offsetLeft - x) ? i : best, 0);
+    dotBtns.forEach((d, i) => d.setAttribute('aria-current', String(i === cur)));
+    prev.disabled = x <= 2;
+    next.disabled = x + car.clientWidth >= car.scrollWidth - 2;
+  };
+  prev.addEventListener('click', () => go(cur - 1));
+  next.addEventListener('click', () => go(cur + 1));
+  dotBtns.forEach((d, i) => d.addEventListener('click', () => go(i)));
+  car.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
+  car.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  window.addEventListener('resize', update);
+  update();
+
+  const track = document.getElementById('track');
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { track.classList.add('on'); io.disconnect(); } }, { threshold: 0.3 });
+  io.observe(track);
 }
 </script>
 </body>
