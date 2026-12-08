@@ -59,13 +59,13 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
 .hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:30px}
-.portrait{position:relative;max-width:460px;justify-self:end;width:100%;aspect-ratio:1/1;display:flex;align-items:flex-end;justify-content:center}
-.portrait::before{content:"";position:absolute;left:8%;right:8%;top:6%;bottom:0;border-radius:50% 50% 28px 28px;background:var(--aqua)}
-.portrait img{position:relative;display:block;width:100%;height:auto}
-.portrait .s1{position:absolute;left:0;top:18%;width:54px;height:54px;border-radius:50%;background:var(--sun)}
-.portrait .s2{position:absolute;right:4%;top:4%;width:28px;height:28px;border-radius:50%;background:var(--coral)}
-.portrait .badge{position:absolute;left:0;bottom:36px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px}
+.portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:10/11;margin:0}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.portrait img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:80%;height:auto;display:block}
+.portrait .front{pointer-events:none}
+.portrait .badge{position:absolute;left:0;bottom:56px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px;z-index:2}
 .portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
+.k{font-weight:800}.k1{color:#1d6f74}.k2{color:#e04e37}.k3{color:#3a55e0}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink);color:var(--bg);border:2px solid var(--ink)}
 .btn:hover{color:var(--bg);opacity:.88}
@@ -76,7 +76,8 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 
 section{padding:clamp(60px,8vw,112px) 0}
 section+section{border-top:1px solid var(--line)}
-.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--aqua-deep);background:var(--aqua-2);padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:14px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral)}
 
 /* hello */
 .hello{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
@@ -85,17 +86,18 @@ section+section{border-top:1px solid var(--line)}
 .facts li::before{content:"";position:absolute;left:0;top:20px;width:12px;height:12px;border-radius:50%;background:var(--aqua)}
 .facts li:nth-child(4n+2)::before{background:var(--coral)}.facts li:nth-child(4n+3)::before{background:var(--sun)}.facts li:nth-child(4n)::before{background:var(--cobalt)}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
-.pics figure{margin:0;border-radius:24px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--t-coral)}
-.pics figure:nth-child(2){background:var(--t-sun);margin-top:28px}
+.pics figure{margin:0;border-radius:24px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.pics figure:nth-child(2){margin-top:28px}
 .pics img{width:auto;height:92%;max-width:100%;object-fit:contain;display:block}
 .sk{display:block;height:auto}
-.avatar{width:112px;height:112px;border-radius:50%;background:var(--t-cobalt);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--bg);border:1px solid var(--line);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
 .avatar img{width:100%;height:auto}
-.connect .avatar{margin:0 auto 20px;width:132px;height:132px;background:var(--aqua)}
+.connect .avatar{margin:0 auto 20px;width:132px;height:132px}
 .loves{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.love{background:var(--c);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
+.love{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
 a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
-.love b{display:block;font-size:16px}
+.love b{display:flex;align-items:center;gap:8px;font-size:16px}
+.love b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--d)}
 .love span{font-size:14px;color:var(--ink2)}
 .linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
 .homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
@@ -114,8 +116,7 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
 .lp{--c:var(--aqua)}.ls{--c:var(--coral)}.lo{--c:var(--cobalt)}.lr{--c:var(--sun)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:72px}
-.stat{background:var(--t-aqua);color:var(--ink);border-radius:20px;padding:22px}
-.stat:nth-child(2){background:var(--t-coral)}.stat:nth-child(3){background:var(--t-sun)}.stat:nth-child(4){background:var(--t-cobalt)}
+.stat{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:22px}
 .stat b{font-weight:800;font-size:clamp(28px,3.6vw,40px);letter-spacing:-0.03em;display:block;white-space:nowrap;line-height:1.1}
 .stat span{font-size:14px;font-weight:500}
 
@@ -170,16 +171,16 @@ details[open] summary{margin-bottom:10px}
 
 /* projects */
 .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.soon{display:flex;flex-direction:column;justify-content:center;min-height:100%;background:var(--t-sun);border-color:transparent}
-.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--t-aqua);color:var(--ink);margin-bottom:12px}
+.soon{border-style:dashed}
+.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);margin-bottom:12px}
 .go{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-weight:700;font-size:15px}
 
 /* mentorship */
-.mbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;background:var(--t-aqua);border-radius:28px;padding:clamp(28px,4vw,48px)}
+.mbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,4vw,48px)}
 .mbox h2{font-size:clamp(30px,4vw,42px)}
 .mbox .sub{font-size:17px;margin-bottom:20px}
 .topics{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.topics li{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--ink2)}
+.topics li{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--ink2)}
 .topics b{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:16px;margin-bottom:2px}
 .topics b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
 .how{font-size:15px;color:var(--ink2);margin:0}
@@ -234,7 +235,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <div class="hero"><div class="wrap">
   <div>
     <h1>Hi, I'm Vanessa.</h1>
-    <p class="lede">I turn ambiguous plans into products people actually use. I lead product, strategy and operations, and I'm happiest where the plan meets the real world.</p>
+    <p class="lede">I turn ambiguous plans into products people actually use. I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>, and I'm happiest where the plan meets the real world.</p>
     <div class="btns">
       <a class="btn" href="#connect">Let's chat</a>
       <a class="btn ghost" href="#work">See my work</a>
@@ -244,9 +245,19 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <a href="mailto:vandecembre@gmail.com">Email ↗</a>
     </div>
   </div>
-  <figure class="portrait" style="margin:0">
-    <span class="s1"></span><span class="s2"></span>
-    <img src="images/sketch-hero.webp" alt="Sketch-style drawing of Vanessa smiling, arms resting on a table" width="800" height="744">
+  <figure class="portrait">
+    <svg viewBox="0 0 500 550" aria-hidden="true">
+      <path d="M262 22C384 12 468 92 458 212C451 300 492 362 472 452C458 520 384 550 272 550H118C58 522 28 452 40 362C50 272 18 202 58 132C98 62 170 28 262 22Z" fill="#85ced1"/>
+      <circle cx="34" cy="250" r="26" fill="#f6c445"/>
+      <circle cx="78" cy="478" r="12" fill="#3a55e0"/>
+      <path d="M372 52c10-18 26-18 24 2s-18 26-2 30 26-14 34-6-6 30 8 32 22-10 28-2" fill="none" stroke="#3a55e0" stroke-width="5" stroke-linecap="round"/>
+      <path d="M470 430c22 30 24 70 6 104M492 420c24 36 26 80 6 120" fill="none" stroke="#ff6f59" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <img src="images/portrait.webp" alt="Vanessa smiling, wearing an orange halter top and a trench coat over her shoulders" width="760" height="1023">
+    <svg class="front" viewBox="0 0 500 550" aria-hidden="true">
+      <path d="M430 96l7 22 22 7-22 7-7 22-7-22-22-7 22-7z" fill="#ff6f59"/>
+      <path d="M58 150l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#3a55e0"/>
+    </svg>
     <span class="badge">Open to new roles</span>
   </figure>
 </div></div>
@@ -269,10 +280,10 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       </div>
       <p class="label" style="margin:8px 0 12px">What I love outside of work</p>
       <div class="loves">
-        <div class="love" style="--c:var(--t-aqua)"><b>Music</b><span class="guess">Always on, always discovering.</span></div>
-        <div class="love" style="--c:var(--t-coral)"><b>Drawing</b><span class="guess">How I slow down and see.</span></div>
-        <a class="love" style="--c:var(--t-sun)" href="https://substack.com/" target="_blank" rel="noopener"><b>Writing ↗</b><span>Essays on my <span class="guess">Substack</span>.</span></a>
-        <div class="love" style="--c:var(--t-cobalt)"><b>Solo travel</b><span>New places, new people.</span></div>
+        <div class="love" style="--d:var(--aqua)"><b>Music</b><span class="guess">Always on, always discovering.</span></div>
+        <div class="love" style="--d:var(--coral)"><b>Drawing</b><span class="guess">How I slow down and see.</span></div>
+        <a class="love" style="--d:var(--sun)" href="https://substack.com/" target="_blank" rel="noopener"><b>Writing ↗</b><span>Essays on my <span class="guess">Substack</span>.</span></a>
+        <div class="love" style="--d:var(--cobalt)"><b>Solo travel</b><span>New places, new people.</span></div>
       </div>
     </div>
   </div>
@@ -441,7 +452,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <div class="mbox">
     <div>
       <div class="avatar"><img src="images/sketch-selfie.webp" alt="Sketch-style drawing of Vanessa smiling" loading="lazy" width="360" height="450"></div>
-      <span class="eyebrow" style="background:var(--bg)">Mentorship</span>
+      <span class="eyebrow">Mentorship</span>
       <h2>Pay it forward</h2>
       <p class="sub">People were generous with their time when I was figuring out my path. Send me a short note on who you are and what you're working through, and come with one or two specific questions.</p>
       <div class="btns"><a class="btn" href="mailto:vandecembre@gmail.com?subject=Mentorship">Ask for a chat</a></div>
