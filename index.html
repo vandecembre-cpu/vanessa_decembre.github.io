@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanessa Decembre</title>
-<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type with soft aqua fields, deep ink text and coral accents.">
+<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type on a mostly white page, with a portrait photo and aqua, coral, yellow and blue accents.">
 <meta name="description" content="Vanessa Decembre is a product, strategy and operations leader in San Francisco who takes products from dev-complete to in-market.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,13 +12,14 @@
 <style>
 /* VOICE: warm, first person, modern and confident.
    IDEA: a winding path. Her career zigzags between research, product, strategy and operations, and that is the point.
-   PICTURE: an orbit map in the hero, and a wavy horizontal timeline whose stops are colored by lens.
-   COLOUR and TYPE: Pantone 2027 Aqua Splash #85CED1 as the dominant field, deep ink #0d2b2e, coral #ff6f59 accent. Manrope throughout.
-   LAYOUT: sticky nav, aqua hero, Hello, What I do with a work carousel and the path timeline, Projects, Mentorship on ink, Connect on aqua. */
+   PICTURE: her own portrait in the hero, framed by soft colour shapes; a wavy horizontal timeline colored by lens.
+   COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral, sun and cobalt as supporting accents. Manrope.
+   LAYOUT: sticky nav, hero with photo, About with photos, Work carousel, Path, Projects carousel, compact Mentorship, Connect. */
 :root{color-scheme:light dark;
   --aqua:#85ced1;--aqua-2:light-dark(#d9f0f1,#16393c);--aqua-deep:light-dark(#1d6f74,#85ced1);
-  --ink-c:#0d2b2e;--coral:#ff6f59;
-  --bg:light-dark(#ffffff,#0b1f21);--card:light-dark(#f3fafa,#123033);--ink:light-dark(#0d2b2e,#e8f4f4);
+  --ink-c:#0d2b2e;--coral:#ff6f59;--sun:#f6c445;--cobalt:#3a55e0;
+  --t-aqua:light-dark(#e3f4f5,#16393c);--t-coral:light-dark(#ffe9e4,#3d2522);--t-sun:light-dark(#fdf3d3,#3a321a);--t-cobalt:light-dark(#e6eafd,#1e2650);
+  --bg:light-dark(#ffffff,#0b1f21);--card:light-dark(#f7f8f8,#123033);--ink:light-dark(#0d2b2e,#e8f4f4);
   --ink2:light-dark(#3d5558,#b5cccd);--ink3:light-dark(#6a8083,#87a1a3);--line:light-dark(#d5e8e9,#22474a);
   --sans:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -54,16 +55,22 @@ nav ul a{text-decoration:none;font-size:15px;font-weight:600;color:var(--ink2);w
 nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 
 /* hero */
-.hero{background:var(--aqua);color:var(--ink-c);padding:clamp(44px,7vw,104px) 0}
+.hero{background:var(--bg);color:var(--ink);padding:clamp(44px,7vw,104px) 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
-.hero .lede{font-size:21px;font-weight:500;color:#1d4246;max-width:540px;margin-bottom:30px}
-.hero .orbit{width:100%;height:auto;display:block}
+.hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:30px}
+.portrait{position:relative;max-width:440px;justify-self:end;width:100%;padding:0 24px 24px 0}
+.portrait::before{content:"";position:absolute;right:0;bottom:0;width:78%;height:82%;border-radius:32px;background:var(--aqua)}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px}
+.portrait .s1{position:absolute;left:-18px;top:14%;width:56px;height:56px;border-radius:50%;background:var(--sun)}
+.portrait .s2{position:absolute;right:-6px;top:-10px;width:30px;height:30px;border-radius:50%;background:var(--coral)}
+.portrait .badge{position:absolute;left:-14px;bottom:44px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px}
+.portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink-c);color:#fff;border:2px solid var(--ink-c)}
-.btn:hover{color:#fff;background:#174246}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink);color:var(--bg);border:2px solid var(--ink)}
+.btn:hover{color:var(--bg);opacity:.88}
 .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
-.btn.ghost:hover{background:rgba(13,43,46,.08);color:inherit}
+.btn.ghost:hover{background:var(--t-aqua);color:inherit}
 .btn.coral{background:var(--coral);border-color:var(--coral);color:#1b0f0c}
 .socials{display:flex;gap:20px;margin-top:24px;font-size:15px;font-weight:600}
 
@@ -76,9 +83,14 @@ section+section{border-top:1px solid var(--line)}
 .facts{list-style:none;padding:0;margin:0}
 .facts li{padding:13px 0 13px 30px;border-bottom:1px solid var(--line);position:relative;font-size:16px;color:var(--ink2)}
 .facts li::before{content:"";position:absolute;left:0;top:20px;width:12px;height:12px;border-radius:50%;background:var(--aqua)}
+.facts li:nth-child(4n+2)::before{background:var(--coral)}.facts li:nth-child(4n+3)::before{background:var(--sun)}.facts li:nth-child(4n)::before{background:var(--cobalt)}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.pics img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block}
+.pics img:nth-child(2){margin-top:28px}
 .linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
 .homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
-.home{flex:0 0 230px;scroll-snap-align:start;background:var(--card);border-radius:20px;padding:20px 22px}
+.home{flex:0 0 230px;scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--aqua);border-radius:20px;padding:20px 22px}
+.home:nth-child(2){border-top-color:var(--coral)}.home:nth-child(3){border-top-color:var(--sun)}.home:nth-child(4){border-top-color:var(--cobalt)}
 .home b{font-weight:800;font-size:19px;display:block}
 .home span{font-size:14px;color:var(--ink3)}
 .home p{font-size:15px;color:var(--ink2);margin:8px 0 0}
@@ -86,14 +98,14 @@ section+section{border-top:1px solid var(--line)}
 
 /* work */
 .pos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 40px}
-.pill{background:var(--card);border-radius:20px;padding:24px}
+.pill{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
 .pill h3{margin-bottom:8px;display:flex;align-items:center;gap:10px}
 .pill h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
-.lp{--c:#1d6f74}.ls{--c:var(--coral)}.lo{--c:#0d2b2e}.lr{--c:#a7b8ba}
-:root .lp{--c:light-dark(#1d6f74,#85ced1)}:root .lo{--c:light-dark(#0d2b2e,#e8f4f4)}
+.lp{--c:var(--aqua)}.ls{--c:var(--coral)}.lo{--c:var(--cobalt)}.lr{--c:var(--sun)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:72px}
-.stat{background:var(--aqua);color:var(--ink-c);border-radius:20px;padding:22px}
+.stat{background:var(--t-aqua);color:var(--ink);border-radius:20px;padding:22px}
+.stat:nth-child(2){background:var(--t-coral)}.stat:nth-child(3){background:var(--t-sun)}.stat:nth-child(4){background:var(--t-cobalt)}
 .stat b{font-weight:800;font-size:clamp(28px,3.6vw,40px);letter-spacing:-0.03em;display:block;white-space:nowrap;line-height:1.1}
 .stat span{font-size:14px;font-weight:500}
 
@@ -104,11 +116,11 @@ section+section{border-top:1px solid var(--line)}
 .arrows button:hover{background:var(--ink);color:var(--bg)}
 .arrows button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
 .car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;padding:2px 2px 16px;align-items:flex-start;scrollbar-width:thin}
-.car>.case{min-width:0;flex:0 0 min(440px,86%);scroll-snap-align:start}
+.car>*{min-width:0;flex:0 0 min(440px,86%);scroll-snap-align:start}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:8px}
 .dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
 .dots button[aria-current=true]{background:var(--coral);width:26px;border-radius:999px}
-.case{background:var(--card);border-radius:22px;padding:26px 28px}
+.case{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px 28px}
 .case .meta{font-size:14px;font-weight:600;color:var(--ink3);margin-bottom:8px}
 .case h3{margin-bottom:12px}
 .case p,.case li{color:var(--ink2);font-size:16px}
@@ -140,7 +152,7 @@ details[open] summary{margin-bottom:10px}
 .stop h3{font-size:20px;margin:2px 0}
 .stop .role{font-size:14px;font-weight:600;color:var(--ink3);margin:0 0 8px}
 .stop .lens{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.stop .lens span{font-size:12px;font-weight:700;padding:3px 10px 3px 8px;border-radius:999px;background:var(--card);display:inline-flex;align-items:center;gap:5px}
+.stop .lens span{font-size:12px;font-weight:700;padding:3px 10px 3px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);display:inline-flex;align-items:center;gap:5px}
 .stop .lens span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
 .stop p{font-size:15px;color:var(--ink2);margin:0}
 .carry{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -148,29 +160,26 @@ details[open] summary{margin-bottom:10px}
 
 /* projects */
 .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--aqua);color:var(--ink-c);margin-bottom:12px}
+.soon{display:flex;flex-direction:column;justify-content:center;min-height:100%;background:var(--t-sun);border-color:transparent}
+.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--t-aqua);color:var(--ink);margin-bottom:12px}
 .go{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-weight:700;font-size:15px}
 
 /* mentorship */
-.mentor{background:var(--ink-c);color:#e8f4f4;border-top:0}
-.mentor .sub,.mentor p{color:#b5cccd}
-.mentor .eyebrow{background:#16393c;color:var(--aqua)}
-.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 40px}
-.offer div{background:#123a3d;border-radius:20px;padding:22px 24px}
-.offer h3{color:#fff;font-size:20px;margin-bottom:6px}
-.offer p{font-size:15px;margin:0}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 32px;display:grid;gap:12px}
-.steps li{counter-increment:s;padding-left:42px;position:relative;color:#b5cccd}
-.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--aqua);color:var(--ink-c);font-size:14px;font-weight:800;display:grid;place-items:center}
-.mentor .guess{color:#0d2b2e}
-.mentor .btn{background:var(--aqua);border-color:var(--aqua);color:var(--ink-c)}
+.mbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;background:var(--t-aqua);border-radius:28px;padding:clamp(28px,4vw,48px)}
+.mbox h2{font-size:clamp(30px,4vw,42px)}
+.mbox .sub{font-size:17px;margin-bottom:20px}
+.topics{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.topics li{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--ink2)}
+.topics b{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:16px;margin-bottom:2px}
+.topics b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.how{font-size:15px;color:var(--ink2);margin:0}
 
 /* connect */
-.connect{background:var(--aqua);color:var(--ink-c);border-top:0}
+.connect{background:var(--bg);color:var(--ink)}
 .connect .wrap{text-align:center}
-.connect .sub{margin-left:auto;margin-right:auto;color:#1d4246}
+.connect .sub{margin-left:auto;margin-right:auto}
+.connect h2 i{font-style:normal;color:var(--coral)}
 .connect .btns{justify-content:center}
-.connect .eyebrow{background:rgba(255,255,255,.55);color:var(--ink-c)}
 .addr{font-size:15px;font-weight:600;margin-top:16px}
 footer{padding:28px 0 40px;color:var(--ink3);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -178,7 +187,8 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 @media (max-width:860px){
   .hero .wrap,.hello,.carry{grid-template-columns:minmax(0,1fr)}
-  .hero .orbit{max-width:400px;margin:0 auto}
+  .portrait{justify-self:center;max-width:380px}
+  .mbox,.topics{grid-template-columns:minmax(0,1fr)}
   .pos,.projects,.offer{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -189,8 +199,6 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   .case{padding:22px}
 }
 @media (prefers-reduced-motion:no-preference){
-  .orbit .spin{animation:spin 90s linear infinite;transform-origin:200px 200px}
-  @keyframes spin{to{transform:rotate(360deg)}}
   .track svg path.draw{stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 2.4s ease}
   .track.on svg path.draw{stroke-dashoffset:0}
 }
@@ -226,23 +234,11 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <a href="mailto:vandecembre@gmail.com">Email ↗</a>
     </div>
   </div>
-  <svg class="orbit" viewBox="0 0 400 400" role="img" aria-label="A map of rings with Vanessa at the centre and the places she has lived around her: Cambridge, Philadelphia, San Francisco and Northern Haiti.">
-    <circle cx="200" cy="200" r="196" fill="#0d2b2e"/>
-    <g fill="none" stroke="#2c5a5e" stroke-width="1.2">
-      <circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="110" stroke-dasharray="3 6"/><circle cx="200" cy="200" r="160"/>
-    </g>
-    <g class="spin">
-      <circle cx="200" cy="40" r="3" fill="#85ced1"/><circle cx="360" cy="200" r="2.5" fill="#85ced1"/><circle cx="87" cy="313" r="2.5" fill="#85ced1"/>
-    </g>
-    <circle cx="200" cy="200" r="28" fill="#85ced1"/>
-    <text x="200" y="206" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="17" fill="#0d2b2e">VD</text>
-    <g font-family="Manrope, sans-serif" font-weight="600" font-size="13" fill="#e8f4f4">
-      <circle cx="304" cy="166" r="7" fill="#e8f4f4"/><text x="292" y="148" text-anchor="middle">Cambridge</text>
-      <circle cx="283" cy="273" r="7" fill="#e8f4f4"/><text x="283" y="298" text-anchor="middle">Philadelphia</text>
-      <circle cx="96" cy="166" r="9" fill="#ff6f59"/><text x="96" y="148" text-anchor="middle">San Francisco</text>
-      <circle cx="137" cy="318" r="7" fill="#e8f4f4"/><text x="137" y="343" text-anchor="middle">Northern Haiti</text>
-    </g>
-  </svg>
+  <figure class="portrait" style="margin:0">
+    <span class="s1"></span><span class="s2"></span>
+    <img src="images/hero.jpg" alt="Vanessa smiling at an outdoor café table in San Francisco" width="1000" height="1333">
+    <span class="badge">Open to new roles</span>
+  </figure>
 </div></div>
 
 <!-- PERSONAL ABOUT -->
@@ -258,6 +254,10 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <p>The thread through all of it: I like turning messy, human problems into systems that make life a bit easier.</p>
     </div>
     <div>
+      <div class="pics">
+        <img src="images/laugh.jpg" alt="Vanessa laughing at dinner with friends" loading="lazy" width="700" height="933">
+        <img src="images/mirror.jpg" alt="Vanessa in a mirror selfie at home" loading="lazy" width="700" height="933">
+      </div>
       <ul class="facts">
         <li>Sociologist by training, operator by trade.</li>
         <li>Speaks English and French, and gets by in Haitian Creole.</li>
@@ -395,8 +395,11 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <section id="projects"><div class="wrap">
   <span class="eyebrow">Projects</span>
   <h2>Things I've built</h2>
-  <p class="sub">Two interactive tools I made on my own time, to test product ideas I care about.</p>
-  <div class="projects">
+  <div class="carhead">
+    <p class="sub" style="margin:0">Interactive tools I make on my own time, to test product ideas I care about.</p>
+    <div class="arrows"><button id="pprev" aria-label="Previous project">←</button><button id="pnext" aria-label="Next project">→</button></div>
+  </div>
+  <div class="car" id="pcar" tabindex="0" aria-label="Things I've built">
     <article class="case">
       <span class="status">Live · 2026</span>
       <h3>Orbit: a map of your people</h3>
@@ -430,35 +433,36 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <div class="tags" style="margin-top:14px"><span class="tag">HTML</span><span class="tag">JavaScript</span></div>
       <p class="go"><a href="facet/">Open the workbook →</a><a href="facet/guide.html">Jump into the guide →</a></p>
     </article>
+    <article class="case soon"><span class="status">Coming soon</span><h3>The next experiment</h3><p><span class="guess">I'm always building something. The next tool will land here.</span></p></article>
   </div>
+  <div class="dots" id="pdots"></div>
 </div></section>
 
 <!-- MENTORSHIP -->
-<section id="mentorship" class="mentor"><div class="wrap">
-  <span class="eyebrow">Mentorship</span>
-  <h2>Mentorship</h2>
-  <p class="sub">People were generous with their time when I was figuring out my path. I try to pay that forward.</p>
-  <div class="offer">
-    <div><h3>Consulting to tech</h3><p>Moving from consulting into product, strategy or operations roles, and telling that story well.</p></div>
-    <div><h3>Chief of Staff &amp; BizOps</h3><p>What these roles really are, how to land one, and how to make the first 90 days count.</p></div>
-    <div><h3>MBA questions</h3><p>Whether to go, how to apply, and how to use the two years.<span class="guess"> Especially for first-generation students and students of color.</span></p></div>
-    <div><h3>Launching in new markets</h3><p>Taking a product into a market where the playbook doesn't exist yet.</p></div>
-  </div>
-  <h3 style="color:#fff;margin-bottom:18px">How it works</h3>
-  <ol class="steps">
-    <li>Send me a short note: who you are, and what you're working through.</li>
-    <li><span class="guess">I hold a few 30-minute calls each month</span>, and I'll reply with a time if I can help.</li>
-    <li>Come with one or two specific questions. We'll get further that way.</li>
-  </ol>
-  <div class="btns">
-    <a class="btn" href="mailto:vandecembre@gmail.com?subject=Mentorship">Ask for a chat</a>
+<section id="mentorship"><div class="wrap">
+  <div class="mbox">
+    <div>
+      <span class="eyebrow" style="background:var(--bg)">Mentorship</span>
+      <h2>Pay it forward</h2>
+      <p class="sub">People were generous with their time when I was figuring out my path. Send me a short note on who you are and what you're working through, and come with one or two specific questions.</p>
+      <div class="btns"><a class="btn" href="mailto:vandecembre@gmail.com?subject=Mentorship">Ask for a chat</a></div>
+    </div>
+    <div>
+      <ul class="topics">
+        <li class="lp"><b>Consulting to tech</b>Making the move into product, strategy or ops.</li>
+        <li class="ls"><b>Chief of Staff &amp; BizOps</b>What the role is and how to land one.</li>
+        <li class="lr"><b>MBA questions</b>Whether to go, and how to use it<span class="guess">, especially for first-gen students</span>.</li>
+        <li class="lo"><b>New markets</b>Launching where no playbook exists yet.</li>
+      </ul>
+      <p class="how"><span class="guess">I hold a few 30-minute calls each month</span> and reply to every note.</p>
+    </div>
   </div>
 </div></section>
 
 <!-- CONNECT -->
 <section id="connect" class="connect"><div class="wrap">
   <span class="eyebrow">Let's connect</span>
-  <h2>Let's build something.</h2>
+  <h2>Let's build something<i>.</i></h2>
   <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I'm also always up for a good conversation about launches, operating well, <span class="guess">Haiti, style, or a book you can't stop recommending</span>.</p>
   <div class="btns">
     <a class="btn" href="mailto:vandecembre@gmail.com">Email me</a>
@@ -485,28 +489,34 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     b.textContent = open ? 'Show more' : 'Show less';
   });
 
-  const car = document.getElementById('car');
-  const cards = [...car.children];
-  const dots = document.getElementById('dots');
-  const prev = document.getElementById('prev'), next = document.getElementById('next');
-  dots.innerHTML = cards.map((c, i) => `<button aria-label="Project ${i + 1}"></button>`).join('');
-  const dotBtns = [...dots.children];
-  let cur = 0;
-  const go = i => { i = Math.max(0, Math.min(cards.length - 1, i)); car.scrollTo({ left: cards[i].offsetLeft - car.offsetLeft, behavior: 'smooth' }); };
-  const update = () => {
-    const x = car.scrollLeft;
-    cur = cards.reduce((best, c, i) => Math.abs(c.offsetLeft - car.offsetLeft - x) < Math.abs(cards[best].offsetLeft - car.offsetLeft - x) ? i : best, 0);
-    dotBtns.forEach((d, i) => d.setAttribute('aria-current', String(i === cur)));
-    prev.disabled = x <= 2;
-    next.disabled = x + car.clientWidth >= car.scrollWidth - 2;
+  const carousel = (cid, pid, nid, did) => {
+    const car = document.getElementById(cid);
+    const cards = [...car.children];
+    const dots = document.getElementById(did);
+    const prev = document.getElementById(pid), next = document.getElementById(nid);
+    dots.innerHTML = cards.map((c, i) => `<button aria-label="Go to item ${i + 1}"></button>`).join('');
+    const dotBtns = [...dots.children];
+    let cur = 0;
+    const off = c => c.offsetLeft - car.offsetLeft;
+    const go = i => { i = Math.max(0, Math.min(cards.length - 1, i)); car.scrollTo({ left: off(cards[i]), behavior: 'smooth' }); };
+    const update = () => {
+      const x = car.scrollLeft, end = x + car.clientWidth >= car.scrollWidth - 2;
+      cur = end ? cards.length - 1 : cards.reduce((b, c, i) => Math.abs(off(c) - x) < Math.abs(off(cards[b]) - x) ? i : b, 0);
+      dotBtns.forEach((d, i) => d.setAttribute('aria-current', String(i === cur)));
+      prev.disabled = x <= 2;
+      next.disabled = end;
+      dots.hidden = car.scrollWidth <= car.clientWidth + 2;
+    };
+    prev.addEventListener('click', () => go(cur - 1));
+    next.addEventListener('click', () => go(cur + 1));
+    dotBtns.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    car.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
+    car.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    window.addEventListener('resize', update);
+    update();
   };
-  prev.addEventListener('click', () => go(cur - 1));
-  next.addEventListener('click', () => go(cur + 1));
-  dotBtns.forEach((d, i) => d.addEventListener('click', () => go(i)));
-  car.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
-  car.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-  window.addEventListener('resize', update);
-  update();
+  carousel('car', 'prev', 'next', 'dots');
+  carousel('pcar', 'pprev', 'pnext', 'pdots');
 
   const track = document.getElementById('track');
   const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { track.classList.add('on'); io.disconnect(); } }, { threshold: 0.3 });
