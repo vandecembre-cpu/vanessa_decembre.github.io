@@ -16,11 +16,11 @@
    COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral, sun and cobalt as supporting accents. Manrope.
    LAYOUT: sticky nav, hero with photo, About with photos, Work carousel, Path, Projects carousel, compact Mentorship, Connect. */
 :root{color-scheme:light;
-  --aqua:#85ced1;--aqua-2:light-dark(#d9f0f1,#16393c);--aqua-deep:light-dark(#1d6f74,#85ced1);
+  --aqua:#85ced1;--aqua-2:#d9f0f1;--aqua-deep:#1d6f74;
   --ink-c:#0d2b2e;--coral:#ff6f59;--sun:#f6c445;--cobalt:#3a55e0;
-  --t-aqua:light-dark(#e3f4f5,#16393c);--t-coral:light-dark(#ffe9e4,#3d2522);--t-sun:light-dark(#fdf3d3,#3a321a);--t-cobalt:light-dark(#e6eafd,#1e2650);
-  --bg:light-dark(#ffffff,#0b1f21);--card:light-dark(#f7f8f8,#123033);--ink:light-dark(#0d2b2e,#e8f4f4);
-  --ink2:light-dark(#3d5558,#b5cccd);--ink3:light-dark(#6a8083,#87a1a3);--line:light-dark(#d5e8e9,#22474a);
+  --t-aqua:#e3f4f5;--t-coral:#ffe9e4;--t-sun:#fdf3d3;--t-cobalt:#e6eafd;
+  --bg:#fbf6ee;--card:#ffffff;--ink:#0d2b2e;
+  --ink2:#3d5558;--ink3:#6a8083;--line:#e9e1d3;
   --sans:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif}
 :root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -90,15 +90,15 @@ section+section{border-top:1px solid var(--line)}
 .facts li::before{content:"";position:absolute;left:0;top:20px;width:12px;height:12px;border-radius:50%;background:var(--aqua)}
 .facts li:nth-child(4n+2)::before{background:var(--coral)}.facts li:nth-child(4n+3)::before{background:var(--sun)}.facts li:nth-child(4n)::before{background:var(--cobalt)}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
-.pics figure{margin:0;border-radius:24px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.pics figure{margin:0;border-radius:24px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--card);border:1px solid var(--line)}
 .pics figure:nth-child(2){margin-top:28px}
 .pics img{width:auto;height:92%;max-width:100%;object-fit:contain;display:block}
 .sk{display:block;height:auto}
-.avatar{width:112px;height:112px;border-radius:50%;background:var(--bg);border:1px solid var(--line);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
 .avatar img{width:100%;height:auto}
 .connect .avatar{margin:0 auto 20px;width:132px;height:132px}
 .loves{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.love{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
+.love{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
 a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .love b{display:flex;align-items:center;gap:8px;font-size:16px}
 .love b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--d)}
@@ -114,13 +114,13 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 
 /* work */
 .pos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 40px}
-.pill{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
 .pill h3{margin-bottom:8px;display:flex;align-items:center;gap:10px}
 .pill h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
 .lp{--c:var(--aqua)}.ls{--c:var(--coral)}.lo{--c:var(--cobalt)}.lr{--c:var(--sun)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:72px}
-.stat{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:22px}
+.stat{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:22px}
 .stat b{font-weight:800;font-size:clamp(28px,3.6vw,40px);letter-spacing:-0.03em;display:block;white-space:nowrap;line-height:1.1}
 .stat span{font-size:14px;font-weight:500}
 
@@ -135,7 +135,7 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:8px}
 .dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
 .dots button[aria-current=true]{background:var(--coral);width:26px;border-radius:999px}
-.case{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px 28px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 28px}
 .case .meta{font-size:14px;font-weight:600;color:var(--ink3);margin-bottom:8px}
 .case h3{margin-bottom:12px}
 .case p,.case li{color:var(--ink2);font-size:16px}
@@ -148,7 +148,7 @@ details[open] summary{margin-bottom:10px}
 .case h4{font-size:15px;margin:16px 0 4px}
 .case ul{padding-left:20px;margin:0 0 12px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.tag{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
 
 /* path timeline */
 .path{margin-top:80px}
@@ -180,11 +180,11 @@ details[open] summary{margin-bottom:10px}
 .go{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-weight:700;font-size:15px}
 
 /* mentorship */
-.mbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,4vw,48px)}
+.mbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,4vw,48px)}
 .mbox h2{font-size:clamp(30px,4vw,42px)}
 .mbox .sub{font-size:17px;margin-bottom:20px}
 .topics{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.topics li{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--ink2)}
+.topics li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--ink2)}
 .topics b{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:16px;margin-bottom:2px}
 .topics b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
 .how{font-size:15px;color:var(--ink2);margin:0}
