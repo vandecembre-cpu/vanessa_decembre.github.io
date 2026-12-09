@@ -59,9 +59,9 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
 .hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:30px}
-.portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:10/11;margin:0}
+.portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:1/1;margin:0}
 .portrait svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.portrait img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:80%;height:auto;display:block}
+.portrait img{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:104%;max-width:none;height:auto;display:block}
 .portrait .front{pointer-events:none}
 .portrait .badge{position:absolute;left:0;bottom:56px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px;z-index:2}
 .portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
@@ -246,15 +246,15 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     </div>
   </div>
   <figure class="portrait">
-    <svg viewBox="0 0 500 550" aria-hidden="true">
+    <svg viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
       <path d="M262 22C384 12 468 92 458 212C451 300 492 362 472 452C458 520 384 550 272 550H118C58 522 28 452 40 362C50 272 18 202 58 132C98 62 170 28 262 22Z" fill="#85ced1"/>
       <circle cx="34" cy="250" r="26" fill="#f6c445"/>
       <circle cx="78" cy="478" r="12" fill="#3a55e0"/>
       <path d="M372 52c10-18 26-18 24 2s-18 26-2 30 26-14 34-6-6 30 8 32 22-10 28-2" fill="none" stroke="#3a55e0" stroke-width="5" stroke-linecap="round"/>
       <path d="M470 430c22 30 24 70 6 104M492 420c24 36 26 80 6 120" fill="none" stroke="#ff6f59" stroke-width="5" stroke-linecap="round"/>
     </svg>
-    <img src="images/portrait.webp" alt="Vanessa smiling, wearing an orange halter top and a trench coat over her shoulders" width="760" height="1023">
-    <svg class="front" viewBox="0 0 500 550" aria-hidden="true">
+    <img src="images/portrait.webp" alt="Illustrated portrait of Vanessa leaning on a table in a blue patterned shirt" width="820" height="762">
+    <svg class="front" viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
       <path d="M430 96l7 22 22 7-22 7-7 22-7-22-22-7 22-7z" fill="#ff6f59"/>
       <path d="M58 150l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#3a55e0"/>
     </svg>
