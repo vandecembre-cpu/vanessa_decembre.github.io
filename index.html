@@ -255,7 +255,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     </div>
     <div class="socials">
       <a href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="mailto:vandecembre@gmail.com">Email ↗</a>
+      <a href="#connect" class="mail">Email ↗</a>
     </div>
   </div>
   <figure class="portrait">
@@ -477,7 +477,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <span class="eyebrow">Mentorship</span>
       <h2>Pay it forward</h2>
       <p class="sub">People were generous with their time when I was figuring out my path. Send me a short note on who you are and what you're working through, and come with one or two specific questions.</p>
-      <div class="btns"><a class="btn" href="mailto:vandecembre@gmail.com?subject=Mentorship">Ask for a chat</a></div>
+      <div class="btns"><a class="btn mail" href="#connect" data-s="Mentorship">Ask for a chat</a></div>
     </div>
     <div>
       <ul class="topics">
@@ -498,10 +498,9 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <h2><span class="star" aria-hidden="true">✦</span> Let's build something<i>.</i> <span class="star s2" aria-hidden="true">✦</span></h2>
   <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I love meeting new people and having interesting conversations, so let's connect.</p>
   <div class="btns">
-    <a class="btn" href="mailto:vandecembre@gmail.com">Email me</a>
+    <a class="btn mail" href="#connect">Email me</a>
     <a class="btn ghost" href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
-  <p class="addr">vandecembre@gmail.com</p>
 </div></section>
 
 
@@ -514,6 +513,14 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <script>
 {
+
+  // email is assembled on click so the address never appears in the page source
+  const mailParts = ['vandecembre', 'gmail.com'];
+  document.querySelectorAll('a.mail').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const subj = a.dataset.s ? '?subject=' + encodeURIComponent(a.dataset.s) : '';
+    window.location.href = 'mai' + 'lto:' + mailParts.join('@') + subj;
+  }));
 
   const desk = document.getElementById('desk');
   let z = 4;
