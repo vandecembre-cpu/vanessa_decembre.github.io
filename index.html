@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanessa Decembre</title>
-<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type on a mostly white page, with sketch-style drawings of her and aqua, coral, yellow and blue accents.">
+<meta name="claude:search" content="Personal website for a product, strategy and operations leader. It has a personal biography, a work section with a carousel of case studies, a horizontal timeline drawn as a winding line that shows a non-linear career path, two side projects, and a mentorship and contact section. Modern sans-serif type on a mostly white page, with a pen-and-ink portrait of her and aqua, coral, yellow and blue accents.">
 <meta name="description" content="Vanessa Decembre is a product, strategy and operations leader in San Francisco who takes products from dev-complete to in-market.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
 <style>
 /* VOICE: warm, first person, modern and confident.
    IDEA: a winding path. Her career zigzags between research, product, strategy and operations, and that is the point.
-   PICTURE: sketch-style drawings made from her photos, each on a different accent colour; a wavy horizontal timeline colored by lens.
+   PICTURE: a pen-and-ink portrait with colourful doodles around it; a wavy horizontal timeline colored by lens.
    COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral, sun and cobalt as supporting accents. Manrope.
    LAYOUT: sticky nav, hero with photo, About with photos, Work carousel, Path, Projects carousel, compact Mentorship, Connect. */
 :root{color-scheme:light;
@@ -60,9 +60,9 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
 .hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:14px}
 .hero .day{font-size:17px;color:var(--ink2);max-width:540px;margin-bottom:30px}
-.portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:1/1;margin:0}
+.portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:10/11;margin:0}
 .portrait svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.portrait img{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:104%;max-width:none;height:auto;display:block}
+.portrait img{mix-blend-mode:multiply;position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:92%;max-width:none;height:auto;display:block}
 .portrait .front{pointer-events:none}
 .portrait .badge{position:absolute;left:0;bottom:56px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px;z-index:2}
 .portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
@@ -95,7 +95,7 @@ section+section{border-top:1px solid var(--line)}
 .pics img{width:auto;height:92%;max-width:100%;object-fit:contain;display:block}
 .sk{display:block;height:auto}
 .avatar{width:112px;height:112px;border-radius:50%;background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
-.avatar img{width:100%;height:auto}
+.avatar img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
 .connect .avatar{margin:0 auto 20px;width:132px;height:132px}
 .loves{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .love{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
@@ -253,15 +253,13 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </div>
   <figure class="portrait">
     <svg viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
-      <defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#85ced1" stroke-width="1.2"/></pattern>
-      <radialGradient id="fade"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="gm"><rect width="500" height="550" fill="url(#fade)"/></mask></defs>
-      <rect x="0" y="0" width="500" height="550" fill="url(#grid)" mask="url(#gm)"/>
+      
       <circle cx="34" cy="250" r="26" fill="#f6c445"/>
       <circle cx="78" cy="478" r="12" fill="#3a55e0"/>
       <path d="M372 52c10-18 26-18 24 2s-18 26-2 30 26-14 34-6-6 30 8 32 22-10 28-2" fill="none" stroke="#3a55e0" stroke-width="5" stroke-linecap="round"/>
       <path d="M470 430c22 30 24 70 6 104M492 420c24 36 26 80 6 120" fill="none" stroke="#ff6f59" stroke-width="5" stroke-linecap="round"/>
     </svg>
-    <img src="images/portrait.webp" alt="Illustrated portrait of Vanessa leaning on a table in a blue patterned shirt" width="820" height="762">
+    <img src="images/drawing.webp" alt="Pen-and-ink drawing of Vanessa looking up and smiling" width="900" height="985">
     <svg class="front" viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
       <path d="M430 96l7 22 22 7-22 7-7 22-7-22-22-7 22-7z" fill="#ff6f59"/>
       <path d="M58 150l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#3a55e0"/>
@@ -284,11 +282,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <p>I also have a love for adventure. I travel solo often, to discover new places and the people who live there. Most of my best stories, and a lot of my best ideas, start that way.</p>
     </div>
     <div>
-      <div class="pics">
-        <figure><img src="images/sketch-smile.webp" alt="Sketch-style drawing of Vanessa smiling at dinner" loading="lazy" width="600" height="749"></figure>
-        <figure><img src="images/sketch-mirror.webp" alt="Sketch-style drawing of Vanessa in a mirror selfie" loading="lazy" width="420" height="1257"></figure>
-      </div>
-      <p class="label" style="margin:8px 0 12px">What I love outside of work</p>
+      <p class="label" style="margin:4px 0 12px">What I love outside of work</p>
       <div class="loves">
         <div class="love" style="--d:var(--aqua)"><b>Music</b><span class="guess">Always on, always discovering.</span></div>
         <div class="love" style="--d:var(--coral)"><b>Drawing</b><span class="guess">How I slow down and see.</span></div>
@@ -461,7 +455,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <section id="mentorship"><div class="wrap">
   <div class="mbox">
     <div>
-      <div class="avatar"><img src="images/sketch-selfie.webp" alt="Sketch-style drawing of Vanessa smiling" loading="lazy" width="360" height="450"></div>
+      <div class="avatar"><img src="images/drawing-face.webp" alt="" loading="lazy" width="293" height="320"></div>
       <span class="eyebrow">Mentorship</span>
       <h2>Pay it forward</h2>
       <p class="sub">People were generous with their time when I was figuring out my path. Send me a short note on who you are and what you're working through, and come with one or two specific questions.</p>
@@ -481,7 +475,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <!-- CONNECT -->
 <section id="connect" class="connect"><div class="wrap">
-  <div class="avatar"><img src="images/sketch-laugh.webp" alt="Sketch-style drawing of Vanessa laughing" loading="lazy" width="360" height="450"></div>
+  <div class="avatar"><img src="images/drawing-face.webp" alt="" loading="lazy" width="293" height="320"></div>
   <span class="eyebrow">Let's connect</span>
   <h2><span class="star" aria-hidden="true">✦</span> Let's build something<i>.</i> <span class="star s2" aria-hidden="true">✦</span></h2>
   <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I'm also always up for a good conversation about launches, operating well, <span class="guess">Haiti, style, or a book you can't stop recommending</span>.</p>
