@@ -103,12 +103,19 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .love b{display:flex;align-items:center;gap:8px;font-size:16px}
 .love b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--d)}
 .love span{font-size:14px;color:var(--ink2)}
-.desk{position:relative;height:340px;margin-top:28px}
-.sticker{position:absolute;height:auto;cursor:grab;touch-action:none;user-select:none;-webkit-user-drag:none;transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg));transition:filter .2s,scale .2s;filter:drop-shadow(0 0 0 transparent)}
-.sticker:hover{scale:1.04}
-.sticker.drag{cursor:grabbing;scale:1.08;filter:drop-shadow(0 12px 16px rgba(13,43,46,.18));transition:none;z-index:3}
-.hint{position:absolute;left:0;bottom:0;margin:0;font-size:14px;color:var(--ink3);font-style:italic}
-@media (max-width:600px){.desk{height:260px}}
+.sticker{position:absolute;z-index:2;cursor:grab;touch-action:none;user-select:none;transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg))}
+.sticker img{display:block;width:100%;height:auto;-webkit-user-drag:none;pointer-events:none}
+.sticker.drag{cursor:grabbing;z-index:5}
+.sticker.drag img{filter:drop-shadow(0 12px 16px rgba(13,43,46,.2));scale:1.06}
+@media (prefers-reduced-motion:no-preference){
+  .bfly img{animation:flutter 3.2s ease-in-out infinite;transform-origin:50% 50%}
+  @keyframes flutter{0%,100%{transform:translateY(0) rotate(0) scaleX(1)}20%{transform:translateY(-10px) rotate(-3deg) scaleX(.9)}40%{transform:translateY(-4px) rotate(2deg) scaleX(1)}60%{transform:translateY(-14px) rotate(-2deg) scaleX(.92)}80%{transform:translateY(-6px) rotate(3deg) scaleX(1)}}
+  .bks img{animation:bob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(-2deg)}}
+  .shoe img{animation:walk 2.4s ease-in-out infinite;transform-origin:30% 100%}
+  @keyframes walk{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(6px,-10px) rotate(-5deg)}50%{transform:translate(12px,0) rotate(0)}75%{transform:translate(6px,-6px) rotate(3deg)}}
+}
+@media (max-width:860px){.sticker{width:96px!important;top:16px!important}.shoe{width:120px!important}}
 .linkbtn{background:none;border:0;color:var(--aqua-deep);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
 .homes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
 .home{flex:0 0 230px;scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--aqua);border-radius:20px;padding:20px 22px}
@@ -278,7 +285,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 </div></div>
 
 <!-- PERSONAL ABOUT -->
-<section id="hello"><span class="deco" style="--c:var(--sun)" aria-hidden="true"></span><div class="wrap">
+<section id="hello"><div class="sticker bfly" style="right:max(4vw,16px);top:40px;width:150px;--r:-4deg" tabindex="0" title="Drag me"><img src="images/butterflies.webp" alt="Drawing of four butterflies" width="283" height="420" draggable="false"></div><div class="wrap">
   <span class="eyebrow">About</span>
   <h2>A little about me</h2>
   <p class="sub">The person behind the launch plans.</p>
@@ -287,12 +294,6 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
       <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and to earn a master's degree. That path taught me early how much it matters when someone opens a door, and how much you can figure out when nobody hands you the map.</p>
       <p>I studied sociology and African American studies at Harvard because I love people and I'm endlessly curious about what makes them tick. I still am. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
       <p>I also have a love for adventure. I travel solo often, to discover new places and the people who live there. Most of my best stories, and a lot of my best ideas, start that way.</p>
-      <div class="desk" id="desk">
-        <img class="sticker" src="images/shoes.webp" alt="Drawing of a pair of hiking shoes" width="420" height="367" style="left:0;top:34%;width:40%;--r:-6deg" draggable="false" tabindex="0">
-        <img class="sticker" src="images/books.webp" alt="Drawing of a stack of old books" width="371" height="420" style="left:40%;top:4%;width:30%;--r:4deg" draggable="false" tabindex="0">
-        <img class="sticker" src="images/butterflies.webp" alt="Drawing of four butterflies" width="283" height="420" style="left:74%;top:18%;width:24%;--r:-3deg" draggable="false" tabindex="0">
-        <p class="hint">Psst, you can move these around.</p>
-      </div>
     </div>
     <div>
       <p class="label" style="margin:4px 0 12px">What I love outside of work</p>
@@ -390,7 +391,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 </div></section>
 
 <!-- PATH -->
-<section id="path"><span class="deco" style="--c:var(--cobalt)" aria-hidden="true"></span><div class="wrap">
+<section id="path"><div class="sticker bks" style="right:max(4vw,16px);top:30px;width:170px;--r:4deg" tabindex="0" title="Drag me"><img src="images/books.webp" alt="Drawing of a stack of old books" width="371" height="420" draggable="false"></div><div class="wrap">
   <span class="eyebrow">Path</span>
   <h2>A non-linear path, on purpose</h2>
   <p class="sub">My career zigzags between research, product, strategy and operations. Each move added a lens, and I use all of them now.</p>
@@ -470,7 +471,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 </div></section>
 
 <!-- MENTORSHIP -->
-<section id="mentorship"><div class="wrap">
+<section id="mentorship"><div class="sticker shoe" style="right:max(4vw,16px);top:40px;width:200px;--r:-6deg" tabindex="0" title="Drag me"><img src="images/shoes.webp" alt="Drawing of a pair of hiking shoes" width="420" height="367" draggable="false"></div><div class="wrap">
   <div class="mbox">
     <div>
       <div class="avatar"><img src="images/drawing-face.webp" alt="" loading="lazy" width="293" height="320"></div>
@@ -522,9 +523,8 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     window.location.href = 'mai' + 'lto:' + mailParts.join('@') + subj;
   }));
 
-  const desk = document.getElementById('desk');
   let z = 4;
-  desk.querySelectorAll('.sticker').forEach(el => {
+  document.querySelectorAll('.sticker').forEach(el => {
     let sx = 0, sy = 0, ox = 0, oy = 0;
     const set = () => { el.style.setProperty('--x', ox + 'px'); el.style.setProperty('--y', oy + 'px'); };
     el.addEventListener('pointerdown', e => {
