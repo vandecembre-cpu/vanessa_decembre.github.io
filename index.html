@@ -13,12 +13,12 @@
 /* VOICE: warm, first person, modern and confident.
    IDEA: a winding path. Her career zigzags between research, product, strategy and operations, and that is the point.
    PICTURE: a pen-and-ink portrait with colourful doodles around it; a wavy horizontal timeline colored by lens.
-   COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral, sun and cobalt as supporting accents. Manrope.
+   COLOUR and TYPE: mostly white. Pantone 2027 Aqua Splash #85CED1 as the lead accent, with coral as the one warm accent and deep teal and ink as quiet supports. Manrope.
    LAYOUT: sticky nav, hero with photo, About with photos, Work carousel, Path, Projects carousel, compact Mentorship, Connect. */
 :root{color-scheme:light;
   --aqua:#85ced1;--aqua-2:#d9f0f1;--aqua-deep:#1d6f74;
-  --ink-c:#0d2b2e;--coral:#ff6f59;--sun:#f6c445;--cobalt:#3a55e0;
-  --t-aqua:#e3f4f5;--t-coral:#ffe9e4;--t-sun:#fdf3d3;--t-cobalt:#e6eafd;
+  --ink-c:#0d2b2e;--coral:#ff6f59;--sun:#1d6f74;--cobalt:#0d2b2e;
+  --t-aqua:#e3f4f5;--t-coral:#ffe9e4;--t-sun:#e3f4f5;--t-cobalt:#eef0ef;
   --bg:#fbf6ee;--card:#ffffff;--ink:#0d2b2e;
   --ink2:#3d5558;--ink3:#6a8083;--line:#e9e1d3;
   --sans:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -58,7 +58,7 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .hero{background:var(--bg);color:var(--ink);padding:clamp(44px,7vw,104px) 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7.5vw,88px);line-height:.98;letter-spacing:-0.035em;margin-bottom:22px}
-.hero .lede{font-size:21px;font-weight:500;color:var(--ink2);max-width:540px;margin-bottom:14px}
+.hero .lede{font-size:clamp(21px,2.2vw,25px);font-weight:600;line-height:1.4;color:var(--ink);max-width:540px;margin-bottom:14px}
 .hero .day{font-size:17px;color:var(--ink2);max-width:540px;margin-bottom:30px}
 .portrait{position:relative;max-width:500px;justify-self:end;width:100%;aspect-ratio:10/11;margin:0}
 .portrait svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -66,7 +66,7 @@ nav ul a:hover{background:var(--aqua-2);color:var(--ink)}
 .portrait .front{pointer-events:none}
 .portrait .badge{position:absolute;left:0;bottom:56px;background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(13,43,46,.14);display:flex;align-items:center;gap:8px;z-index:2}
 .portrait .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#2bb673}
-.k{font-weight:800}.k1{color:#1d6f74}.k2{color:#e04e37}.k3{color:#3a55e0}
+.k{font-weight:800}.k1{color:#1d6f74}.k2{color:#e04e37}.k3{color:#0d2b2e}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--ink);color:var(--bg);border:2px solid var(--ink)}
 .btn:hover{color:var(--bg);opacity:.88}
@@ -203,7 +203,7 @@ details[open] summary{margin-bottom:10px}
 .connect .wrap{text-align:center}
 .connect .sub{margin-left:auto;margin-right:auto}
 .connect h2 i{font-style:normal;color:var(--coral)}
-.star{color:var(--sun);font-size:.6em;vertical-align:middle}.star.s2{color:var(--cobalt)}
+.star{color:var(--aqua);font-size:.6em;vertical-align:middle}.star.s2{color:var(--coral)}
 .connect .btns{justify-content:center}
 .addr{font-size:15px;font-weight:600;margin-top:16px}
 footer{padding:36px 0 40px;border-top:1px solid var(--line);color:var(--ink3);font-size:14px}
@@ -253,8 +253,8 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <div class="hero"><div class="wrap">
   <div>
     <h1>Hi, I'm Vanessa.</h1>
-    <p class="lede">Come on in. This is my little corner of the internet, where I share what I'm building, writing, listening to and wondering about. Make yourself at home and wander around. Like me, it's always a work in progress.</p>
-    <p class="day">By day, I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>, connecting big-picture thinking to practical action that serves people.</p>
+    <p class="lede">I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>, connecting big-picture thinking to practical action that serves people.</p>
+    <p class="day">Come on in. This is my little corner of the internet, where I share what I'm building, writing, listening to and wondering about. Like me, it's always a work in progress.</p>
     <div class="btns">
       <a class="btn" href="#connect">Let's chat</a>
       <a class="btn ghost" href="#work">See my work</a>
@@ -267,16 +267,12 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <figure class="portrait">
     <svg viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
       
-      <circle cx="34" cy="250" r="26" fill="#f6c445"/>
-      <circle cx="78" cy="478" r="12" fill="#3a55e0"/>
-      <path d="M372 52c10-18 26-18 24 2s-18 26-2 30 26-14 34-6-6 30 8 32 22-10 28-2" fill="none" stroke="#3a55e0" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="34" cy="250" r="26" fill="#d9f0f1"/>
       <path d="M470 430c22 30 24 70 6 104M492 420c24 36 26 80 6 120" fill="none" stroke="#ff6f59" stroke-width="5" stroke-linecap="round"/>
     </svg>
     <img src="images/drawing.webp" alt="Pen-and-ink drawing of Vanessa looking up and smiling" width="900" height="985">
     <svg class="front" viewBox="0 0 500 550" preserveAspectRatio="none" aria-hidden="true">
       <path d="M430 96l7 22 22 7-22 7-7 22-7-22-22-7 22-7z" fill="#ff6f59"/>
-      <path d="M58 150l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#3a55e0"/>
-      <path d="M470 300l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#f6c445"/>
       <path d="M140 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#85ced1"/>
     </svg>
     <span class="badge">Open to new roles</span>
@@ -308,7 +304,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 
 <!-- WORK ABOUT -->
-<section id="work"><span class="deco" style="--c:var(--coral)" aria-hidden="true"></span><div class="wrap">
+<section id="work"><div class="wrap">
   <span class="eyebrow">Work</span>
   <h2>What I do</h2>
   <p class="sub">I'm a product, strategy and operations leader. I connect the big picture to the next practical step, and I believe good strategy should serve people, solve real problems and leave something tangible behind.</p>
@@ -390,7 +386,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 </div></section>
 
 <!-- PATH -->
-<section id="path"><div class="sticker bks" style="right:max(4vw,16px);top:30px;width:136px;--r:4deg" tabindex="0" title="Drag me"><img src="images/books.webp" alt="Drawing of a stack of old books" width="371" height="420" draggable="false"></div><div class="wrap">
+<section id="path"><div class="wrap">
   <span class="eyebrow">Path</span>
   <h2>A non-linear path, on purpose</h2>
   <p class="sub">My career zigzags between research, product, strategy and operations. Each move added a lens, and I use all of them now.</p>
@@ -470,7 +466,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 </div></section>
 
 <!-- MENTORSHIP -->
-<section id="mentorship"><div class="sticker shoe" style="right:max(4vw,16px);top:40px;width:160px;--r:-6deg" tabindex="0" title="Drag me"><img src="images/shoes.webp" alt="Drawing of a pair of hiking shoes" width="420" height="367" draggable="false"></div><div class="wrap">
+<section id="mentorship"><div class="wrap">
   <div class="mbox">
     <div>
       <div class="avatar"><img src="images/drawing-grad-face.webp" alt="Pen-and-ink drawing of Vanessa smiling at her graduation" loading="lazy" width="300" height="300"></div>
