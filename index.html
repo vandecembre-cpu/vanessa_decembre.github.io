@@ -123,9 +123,17 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .pill h3{margin-bottom:8px;display:flex;align-items:center;gap:10px}
 .pill h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
+.pitch{max-width:700px}.pitch p{color:var(--ink2)}.pitch .sub{margin-bottom:16px;color:var(--ink)}
+.together{margin-top:64px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,44px)}
+.steps{list-style:none;counter-reset:st;padding:0;margin:18px 0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps li{counter-increment:st;border-top:3px solid var(--aqua);padding-top:14px}
+.steps li:nth-child(2){border-top-color:var(--coral)}.steps li:nth-child(3){border-top-color:var(--ink)}
+.steps b{display:block;font-size:18px;margin-bottom:4px}.steps b::before{content:counter(st) ". ";color:var(--aqua-deep)}
+.steps span{color:var(--ink2);font-size:16px}
+@media (max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
 .intro{font-size:17px;color:var(--ink2);max-width:640px;margin:-20px 0 40px}
 .lp{--c:var(--aqua)}.ls{--c:var(--coral)}.lo{--c:var(--cobalt)}.lr{--c:var(--sun)}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:72px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 56px}
 .stat{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:22px}
 .stat b{font-weight:800;font-size:clamp(28px,3.6vw,40px);letter-spacing:-0.03em;display:block;white-space:nowrap;line-height:1.1}
 .stat span{font-size:14px;font-weight:500}
@@ -301,10 +309,26 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <!-- WORK ABOUT -->
 <section id="work"><div class="wrap">
-  <span class="eyebrow">Work</span>
-  <h2>What I do</h2>
-  <p class="sub">I'm a product, strategy and operations leader. I connect the big picture to the next practical step, and I believe good strategy should serve people, solve real problems and leave something tangible behind.</p>
-  <p class="intro">I pair analytical rigor with empathy, and ambition with purpose. I'll say the direct thing and ask the question others skip, and then I bring people along with me.</p>
+  <span class="eyebrow">What I do</span>
+  <h2>I solve hard, messy problems with founders.</h2>
+  <div class="pitch">
+    <p class="sub">There's always a problem to solve, and I get real satisfaction from helping people and organizations move the needle, whatever their domain.</p>
+    <p>I'm at my best when an idea is still abstract, a bit in the clouds, and needs to become a plan someone can act on. I find the hard problem, build the structure around it, and keep the people steady while we get it done. Most problems have people in them, and I'm good at both sides.</p>
+    <p>I work with a lot of ownership. I have a strong view of what good looks like, and I don't do anything halfway. If you want someone who'll think it through with you and stay in it until it's done, I'm a good fit.</p>
+  </div>
+
+  <h3 class="h3big" style="margin:48px 0 14px">What I've done</h3>
+  <div class="pitch">
+    <p>Harvard and Wharton educated, with ten years at Uber, Salesforce, and Accenture, I've launched programs, caught problems early, and led teams through change, from a courier safety program that signed up hundreds of couriers in weeks to a vendor selection that projected over $55M in savings to a sales tool deployed in half the usual time.</p>
+    <p>Most recently at Nclusion, I took four financial products from nothing to live in Northern Haiti. I built the testing, the playbooks, and the training, and I hired and developed the people who now run it.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>4</b><span>financial products launched 0→1 in Haiti</span></div>
+    <div class="stat"><b>~2 wks</b><span>dev-complete to in-market, per product</span></div>
+    <div class="stat"><b>$55M+</b><span>projected five-year savings, MBTA procurement</span></div>
+    <div class="stat"><b>~5%</b><span>sales uplift from a late-quarter recovery plan</span></div>
+  </div>
+
 
   <h3 class="h3big" style="margin:8px 0 18px">How I show up</h3>
   <div class="pos">
@@ -314,13 +338,6 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     <div class="pill lo"><h3>Entrepreneurial</h3><p>Ambiguity energizes me. I like building from zero to one and turning an idea into something real.</p></div>
     <div class="pill ls"><h3>Purpose-driven</h3><p>Outcomes over optics. I want the work to make a difference someone can feel.</p></div>
     <div class="pill lp"><h3>Curious</h3><p>A sociologist's eye and an operator's hands. I follow problems past their obvious edges.</p></div>
-  </div>
-
-  <div class="stats">
-    <div class="stat"><b>4</b><span>financial products launched 0→1 in Haiti</span></div>
-    <div class="stat"><b>~2 wks</b><span>dev-complete to in-market, per product</span></div>
-    <div class="stat"><b>$55M+</b><span>projected five-year savings, MBTA procurement</span></div>
-    <div class="stat"><b>~5%</b><span>sales uplift from a late-quarter recovery plan</span></div>
   </div>
 
   <div class="carhead">
@@ -379,6 +396,16 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </div>
   </div>
   <div class="dots" id="dots"></div>
+
+  <div class="wrap"><div class="together">
+    <h3 class="h3big">How we'd work together</h3>
+    <ol class="steps">
+      <li><b>Talk</b><span>We start with a 30-minute conversation to find one narrow problem.</span></li>
+      <li><b>Scope</b><span>After we talk, I'll send you a scope within a couple of days.</span></li>
+      <li><b>A quarter</b><span>Then we spend a quarter on it. I take it apart, we fix it, and I leave your team in a better place.</span></li>
+    </ol>
+    <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
+  </div></div>
 </div></section>
 
 <!-- PATH -->
