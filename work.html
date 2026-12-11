@@ -245,6 +245,14 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 .explore b{display:block;font-size:18px;margin-bottom:4px}.explore span{color:var(--ink2);font-size:15px}
 @media (max-width:860px){.explore{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:520px){.explore{grid-template-columns:minmax(0,1fr)}}
+.built{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.bcard:hover{border-color:var(--aqua);color:var(--ink)}
+.bcard b{display:block;font-size:17px;margin-bottom:4px}.bcard span{display:block;font-size:15px;color:var(--ink2);line-height:1.5}
+.bcard.pet{background:var(--t-aqua);border-color:transparent}
+.bcard sup,.footnote sup{color:var(--coral);font-weight:800}
+.footnote{font-size:14px;color:var(--ink3);margin-top:14px}
+@media (max-width:860px){.built{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -381,47 +389,20 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <section id="projects"><span class="deco" style="--c:var(--aqua)" aria-hidden="true"></span><div class="wrap">
   <span class="eyebrow">Projects</span>
   <h2>Things I've built</h2>
-  <div class="carhead">
-    <p class="sub" style="margin:0">Interactive tools I make on my own time, to test product ideas I care about.</p>
-    <div class="arrows"><button id="pprev" aria-label="Previous project">←</button><button id="pnext" aria-label="Next project">→</button></div>
+  <p class="sub">A high-level look at my product work. Each one opens the full write-up in my portfolio.</p>
+  <div class="built">
+    <a class="bcard" href="portfolio.html#gates"><b>Market-validation framework</b><span>Shared gates and stages so product, ops and leadership agree on what "ready" means.</span></a>
+    <a class="bcard" href="portfolio.html#sandbox"><b>Agent Training Sandbox</b><span>A PRD for a practice app that trains, scores and certifies agents before they go live.</span></a>
+    <a class="bcard" href="portfolio.html#training-mode"><b>POS Training Mode</b><span>Safe practice on the production device, with server-side data isolation.</span></a>
+    <a class="bcard" href="portfolio.html#launch"><b>Training Mode launch plan</b><span>Milestones, gates, KPIs and a risk register for the V1 pilot.</span></a>
+    <a class="bcard" href="portfolio.html#kya"><b>Agent onboarding (KYA)</b><span>A compliance framework turned into a working process, then product requirements.</span></a>
+    <a class="bcard" href="portfolio.html#custody"><b>Card custody tracking</b><span>Scan-to-confirm at every handoff so no card goes unaccounted for.</span></a>
+    <a class="bcard" href="portfolio.html#field-training"><b>Field training strategy</b><span>A train-the-trainer model and reusable rollout guides.</span></a>
+    <a class="bcard pet" href="orbit-relationship-map.html"><b>Orbit<sup>*</sup></b><span>A map of your people: everyone you know, at their real distance and colored by closeness.</span></a>
+    <a class="bcard pet" href="facet/"><b>Facet<sup>*</sup></b><span>An interactive style workbook with a companion guide, The Edit.</span></a>
   </div>
-  <div class="car" id="pcar" tabindex="0" aria-label="Things I've built">
-    <article class="case">
-      <span class="status">Live · 2026</span>
-      <h3>Orbit: a map of your people</h3>
-      <p>A contact list tells you who you know. Orbit shows you everyone at once, and where they are: each person at their real distance and direction from you, colored by closeness from family to acquaintance.</p>
-      <details><summary>Product decisions</summary>
-        <p><b>What I was testing:</b> whether seeing your whole network at once brings back people you'd forgotten.</p>
-        <ul>
-          <li>Acquaintances get their own tier, because they often open new doors and are the easiest to forget.</li>
-          <li>Real geography, so you can see who's in the city you're targeting.</li>
-          <li>Example data loads so nobody starts with an empty map.</li>
-          <li>Private by default: the map lives in your browser.</li>
-        </ul>
-        <p><b>Next:</b> a "last in touch" date, to see whether the map leads to action, and a phone layout.</p>
-      </details>
-      <div class="tags" style="margin-top:14px"><span class="tag">D3.js</span><span class="tag">JavaScript</span></div>
-      <p class="go"><a href="orbit-relationship-map.html">Open Orbit →</a></p>
-    </article>
-    <article class="case">
-      <span class="status">Live · 2026</span>
-      <h3>Facet: an interactive style workbook</h3>
-      <p>Most style tools hand you a label. Facet starts from the opposite idea: you're several people, and your closet should dress the ones you actually live as. It's an eight-step workbook with a companion guide, The Edit.</p>
-      <details><summary>Product decisions</summary>
-        <p><b>What I was testing:</b> whether structure can slow down a decision people usually make on impulse.</p>
-        <ul>
-          <li>Your real week drives everything: the closet chart, the shopping list and the budget.</li>
-          <li>AI is a layer, not a dependency. The Edit works on its own.</li>
-          <li>Your data stays in your browser, with save and restore instead of accounts.</li>
-        </ul>
-        <p><b>Next:</b> find where people drop off, and measure success as buying fewer things and wearing more of them.</p>
-      </details>
-      <div class="tags" style="margin-top:14px"><span class="tag">HTML</span><span class="tag">JavaScript</span></div>
-      <p class="go"><a href="facet/">Open the workbook →</a><a href="facet/guide.html">Jump into the guide →</a></p>
-    </article>
-    <article class="case soon"><span class="status">More to come</span><h3>The next experiment</h3><p>I'm always building something. The next tool will land here.</p></article>
-  </div>
-  <div class="dots" id="pdots"></div>
+  <p class="footnote"><sup>*</sup> Pet projects I build on my own time to test product ideas I care about.</p>
+  <p style="margin-top:20px"><a class="btn ghost" href="portfolio.html">See the full portfolio →</a></p>
 </div></section>
 
 
