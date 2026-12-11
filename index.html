@@ -124,7 +124,7 @@ a.love:hover{color:var(--ink);outline:2px solid var(--ink)}
 .pill h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
 .pill p{font-size:15px;color:var(--ink2);margin:0}
 .pitch{max-width:700px}.pitch p{color:var(--ink2)}.pitch .sub{margin-bottom:16px;color:var(--ink)}
-.together{margin-top:64px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,44px)}
+.together{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,44px)}
 .steps{list-style:none;counter-reset:st;padding:0;margin:18px 0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .steps li{counter-increment:st;border-top:3px solid var(--aqua);padding-top:14px}
 .steps li:nth-child(2){border-top-color:var(--coral)}.steps li:nth-child(3){border-top-color:var(--ink)}
@@ -244,10 +244,11 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <header><div class="wrap"><nav>
   <a class="brand" href="#top">Vanessa Decembre<i>.</i></a>
   <ul>
-    <li><a href="#hello">About</a></li>
     <li><a href="#work">Work</a></li>
+    <li><a href="#hello">About</a></li>
     <li><a href="#path">Path</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
     <li><a href="#mentorship">Mentorship</a></li>
     <li><a href="#connect">Let's connect</a></li>
   </ul>
@@ -258,11 +259,11 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <div class="hero"><div class="wrap">
   <div>
     <h1>Hi, I'm Vanessa.</h1>
-    <p class="lede">I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>, connecting big-picture thinking to practical action that serves people.</p>
-    <p class="day">Come on in. This is my little corner of the internet, where I share what I'm building, writing, listening to and wondering about. Like me, it's always a work in progress.</p>
+    <p class="lede">I solve hard, messy problems with founders.</p>
+    <p class="day">I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>. I take an idea that's still a bit in the clouds and turn it into a plan someone can act on, then stay in it until it's done.</p>
     <div class="btns">
-      <a class="btn" href="#connect">Let's chat</a>
-      <a class="btn ghost" href="#work">See my work</a>
+      <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
+      <a class="btn ghost" href="#work">What I offer</a>
     </div>
     <div class="socials">
       <a href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -283,40 +284,25 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </figure>
 </div></div>
 
-<!-- PERSONAL ABOUT -->
-<section id="hello"><div class="sticker bfly" style="right:max(4vw,16px);top:40px;width:120px;--r:-4deg" tabindex="0" title="Drag me"><img src="images/butterflies.webp" alt="Drawing of four butterflies" width="283" height="420" draggable="false"></div><div class="wrap">
-  <span class="eyebrow">About</span>
-  <h2>A little about me</h2>
-  <p class="sub">The person behind the launch plans.</p>
-  <div class="hello">
-    <div class="read">
-      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and to earn a master's degree. That path taught me early how much it matters when someone opens a door, and how much you can figure out when nobody hands you the map.</p>
-      <p>I studied sociology and African American studies at Harvard because I love people and I'm endlessly curious about what makes them tick. I still am. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
-      <p>I also have a love for adventure. I travel solo often, to discover new places and the people who live there. Most of my best stories, and a lot of my best ideas, start that way.</p>
-    </div>
-    <div>
-      <p class="label" style="margin:4px 0 12px">What I love outside of work</p>
-      <div class="loves">
-        <div class="love" style="--d:var(--aqua)"><b>Music</b><span>Constant soundtracks and endless rabbit holes of discovery.</span></div>
-        <div class="love" style="--d:var(--coral)"><b>Drawing</b><span>A practice in slowing down, paying attention, and seeing things differently.</span></div>
-        <a class="love" style="--d:var(--sun)" href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener"><b>Writing ↗</b><span>Making sense of the world through essays and reflections on Substack.</span></a>
-        <div class="love" style="--d:var(--cobalt)"><b>Solo travel</b><span>Finding perspective in unfamiliar places and the people I meet along the way.</span></div>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-
 <!-- WORK ABOUT -->
 <section id="work"><div class="wrap">
   <span class="eyebrow">What I do</span>
-  <h2>I solve hard, messy problems with founders.</h2>
+  <h2>What I offer</h2>
   <div class="pitch">
     <p class="sub">There's always a problem to solve, and I get real satisfaction from helping people and organizations move the needle, whatever their domain.</p>
     <p>I'm at my best when an idea is still abstract, a bit in the clouds, and needs to become a plan someone can act on. I find the hard problem, build the structure around it, and keep the people steady while we get it done. Most problems have people in them, and I'm good at both sides.</p>
     <p>I work with a lot of ownership. I have a strong view of what good looks like, and I don't do anything halfway. If you want someone who'll think it through with you and stay in it until it's done, I'm a good fit.</p>
   </div>
 
+  <div class="together">
+    <h3 class="h3big">How we'd work together</h3>
+    <ol class="steps">
+      <li><b>Talk</b><span>We start with a 30-minute conversation to find one narrow problem.</span></li>
+      <li><b>Scope</b><span>After we talk, I'll send you a scope within a couple of days.</span></li>
+      <li><b>A quarter</b><span>Then we spend a quarter on it. I take it apart, we fix it, and I leave your team in a better place.</span></li>
+    </ol>
+    <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
+  </div>
   <h3 class="h3big" style="margin:48px 0 14px">What I've done</h3>
   <div class="pitch">
     <p>Harvard and Wharton educated, with ten years at Uber, Salesforce, and Accenture, I've launched programs, caught problems early, and led teams through change, from a courier safety program that signed up hundreds of couriers in weeks to a vendor selection that projected over $55M in savings to a sales tool deployed in half the usual time.</p>
@@ -396,17 +382,33 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </div>
   </div>
   <div class="dots" id="dots"></div>
+  <p style="margin-top:28px"><a class="btn ghost" href="portfolio.html">See my product portfolio →</a></p>
 
-  <div class="wrap"><div class="together">
-    <h3 class="h3big">How we'd work together</h3>
-    <ol class="steps">
-      <li><b>Talk</b><span>We start with a 30-minute conversation to find one narrow problem.</span></li>
-      <li><b>Scope</b><span>After we talk, I'll send you a scope within a couple of days.</span></li>
-      <li><b>A quarter</b><span>Then we spend a quarter on it. I take it apart, we fix it, and I leave your team in a better place.</span></li>
-    </ol>
-    <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
-  </div></div>
 </div></section>
+
+<!-- PERSONAL ABOUT -->
+<section id="hello"><div class="sticker bfly" style="right:max(4vw,16px);top:40px;width:120px;--r:-4deg" tabindex="0" title="Drag me"><img src="images/butterflies.webp" alt="Drawing of four butterflies" width="283" height="420" draggable="false"></div><div class="wrap">
+  <span class="eyebrow">About</span>
+  <h2>A little about me</h2>
+  <p class="sub">Come on in. This is my little corner of the internet, where I share what I'm building, writing, listening to and wondering about. Like me, it's always a work in progress.</p>
+  <div class="hello">
+    <div class="read">
+      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and to earn a master's degree. That path taught me early how much it matters when someone opens a door, and how much you can figure out when nobody hands you the map.</p>
+      <p>I studied sociology and African American studies at Harvard because I love people and I'm endlessly curious about what makes them tick. I still am. That curiosity shows up in everything I build, from a 0→1 launch to the little tools I make on weekends. I work in English and French, with working Haitian Creole.</p>
+      <p>I also have a love for adventure. I travel solo often, to discover new places and the people who live there. Most of my best stories, and a lot of my best ideas, start that way.</p>
+    </div>
+    <div>
+      <p class="label" style="margin:4px 0 12px">What I love outside of work</p>
+      <div class="loves">
+        <div class="love" style="--d:var(--aqua)"><b>Music</b><span>Constant soundtracks and endless rabbit holes of discovery.</span></div>
+        <div class="love" style="--d:var(--coral)"><b>Drawing</b><span>A practice in slowing down, paying attention, and seeing things differently.</span></div>
+        <a class="love" style="--d:var(--sun)" href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener"><b>Writing ↗</b><span>Making sense of the world through essays and reflections on Substack.</span></a>
+        <div class="love" style="--d:var(--cobalt)"><b>Solo travel</b><span>Finding perspective in unfamiliar places and the people I meet along the way.</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
 
 <!-- PATH -->
 <section id="path"><div class="wrap">
