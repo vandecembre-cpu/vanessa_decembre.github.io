@@ -245,6 +245,11 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 .explore b{display:block;font-size:18px;margin-bottom:4px}.explore span{color:var(--ink2);font-size:15px}
 @media (max-width:860px){.explore{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:520px){.explore{grid-template-columns:minmax(0,1fr)}}
+.me{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center;margin-top:56px;max-width:860px}
+.me img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:#fff;mix-blend-mode:multiply}
+.me p{color:var(--ink2);margin-bottom:10px}
+.me .more{font-weight:700;color:var(--aqua-deep);text-decoration:none}
+@media (max-width:520px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:96px;height:96px}}
 </style>
 </head>
 <body>
@@ -313,6 +318,14 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   </div>
 
 
+  <div class="me">
+    <img src="images/drawing-grad-face.webp" alt="Pen-and-ink drawing of Vanessa smiling" width="300" height="300" loading="lazy">
+    <div>
+      <h3 class="h3big">A little about me</h3>
+      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and earn a master's degree. I love people and I'm endlessly curious about what makes them tick. Outside of work, you'll find me drawing, writing on <a href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener">Substack</a>, or off on a solo trip somewhere new.</p>
+      <a class="more" href="about.html">More about me →</a>
+    </div>
+  </div>
   <div class="explore">
     <a href="work.html"><b>Work →</b><span>What I've done, case studies and my non-linear path.</span></a>
     <a href="portfolio.html"><b>Portfolio →</b><span>Frameworks, PRDs and launch plans, in detail.</span></a>
