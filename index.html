@@ -236,21 +236,33 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   .track svg path.draw{stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 2.4s ease}
   .track.on svg path.draw{stroke-dashoffset:0}
 }
+.back{display:inline-block;font-size:15px;font-weight:600;color:var(--ink2);text-decoration:none;margin-bottom:28px}
+#work{padding-top:clamp(36px,5vw,64px)}
+.explore{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.explore a{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;text-decoration:none;border-top:5px solid var(--aqua)}
+.explore a:nth-child(2){border-top-color:var(--coral)}.explore a:nth-child(3){border-top-color:var(--aqua-deep)}.explore a:nth-child(4){border-top-color:var(--ink)}
+.explore a:hover{color:var(--ink);box-shadow:0 8px 24px rgba(13,43,46,.08)}
+.explore b{display:block;font-size:18px;margin-bottom:4px}.explore span{color:var(--ink2);font-size:15px}
+@media (max-width:860px){.explore{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:520px){.explore{grid-template-columns:minmax(0,1fr)}}
+.me{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center;margin-top:56px;max-width:860px}
+.me img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:#fff;mix-blend-mode:multiply}
+.me p{color:var(--ink2);margin-bottom:10px}
+.me .more{font-weight:700;color:var(--aqua-deep);text-decoration:none}
+@media (max-width:520px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:96px;height:96px}}
 </style>
 </head>
 <body>
 <p class="banner">Preview. Text highlighted in yellow is my guess. Please confirm or correct it.</p>
 
 <header><div class="wrap"><nav>
-  <a class="brand" href="#top">Vanessa Decembre<i>.</i></a>
+  <a class="brand" href="./">Vanessa Decembre<i>.</i></a>
   <ul>
-    <li><a href="#work">Work</a></li>
+    <li><a href="work.html">Work</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="#path">Path</a></li>
-    <li><a href="#projects">Projects</a></li>
     <li><a href="portfolio.html">Portfolio</a></li>
     <li><a href="mentorship.html">Mentorship</a></li>
-    <li><a href="#connect">Let's connect</a></li>
+    <li><a href="./#connect">Let's connect</a></li>
   </ul>
 </nav></div></header>
 
@@ -304,171 +316,24 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     </ol>
     <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
   </div>
-  <h3 class="h3big" style="margin:48px 0 14px">What I've done</h3>
-  <div class="pitch">
-    <p>Harvard and Wharton educated, with ten years at Uber, Salesforce, and Accenture, I've launched programs, caught problems early, and led teams through change, from a courier safety program that signed up hundreds of couriers in weeks to a vendor selection that projected over $55M in savings to a sales tool deployed in half the usual time.</p>
-    <p>Most recently at Nclusion, I took four financial products from nothing to live in Northern Haiti. I built the testing, the playbooks, and the training, and I hired and developed the people who now run it.</p>
-  </div>
-  <div class="stats">
-    <div class="stat"><b>4</b><span>financial products launched 0→1 in Haiti</span></div>
-    <div class="stat"><b>~2 wks</b><span>dev-complete to in-market, per product</span></div>
-    <div class="stat"><b>$55M+</b><span>projected five-year savings, MBTA procurement</span></div>
-    <div class="stat"><b>~5%</b><span>sales uplift from a late-quarter recovery plan</span></div>
-  </div>
 
 
-  <h3 class="h3big" style="margin:8px 0 18px">How I show up</h3>
-  <div class="pos">
-    <div class="pill lp"><h3>Strategic</h3><p>I see the bigger picture, connect ideas that don't obviously belong together, and spot the opportunity others walk past.</p></div>
-    <div class="pill ls"><h3>Direct</h3><p>Clarity over corporate jargon. I'm comfortable challenging assumptions, including my own.</p></div>
-    <div class="pill lr"><h3>Human-centered</h3><p>I look at business through people: how they behave, what they need and what they actually live through.</p></div>
-    <div class="pill lo"><h3>Entrepreneurial</h3><p>Ambiguity energizes me. I like building from zero to one and turning an idea into something real.</p></div>
-    <div class="pill ls"><h3>Purpose-driven</h3><p>Outcomes over optics. I want the work to make a difference someone can feel.</p></div>
-    <div class="pill lp"><h3>Curious</h3><p>A sociologist's eye and an operator's hands. I follow problems past their obvious edges.</p></div>
-  </div>
-
-  <div class="carhead">
-    <div><h3 class="h3big">Things I've worked on</h3><p class="subsm" style="margin:0">Five projects that show how I operate. Swipe, or use the arrows.</p></div>
-    <div class="arrows"><button id="prev" aria-label="Previous project">←</button><button id="next" aria-label="Next project">→</button></div>
-  </div>
-  <div class="car" id="car" tabindex="0" aria-label="Selected work">
-    <article class="case" tabindex="-1">
-      <p class="meta">Nclusion · 0→1 launch · 2025 – present</p>
-      <h3>Taking four financial products to market in Northern Haiti</h3>
-      <div class="tags" style="margin-bottom:12px"><span class="tag">0→1 launch</span><span class="tag">Go-to-market</span><span class="tag">Fintech</span></div>
-      <p class="result"><strong>Result:</strong> Dev-complete to in-market in about two weeks per product. Grew the network from zero to about 200 agents and 1,400 cards, and cut a stalled backlog of about 100 items to 25 actionable ones.</p>
-      <details><summary>Read the story</summary>
-        <p>I joined with products that were dev-complete but had no playbook, no agent network and no way to test in-market. I defined what "launch" meant for each product (first agent live, first transaction), built training and playbooks with a small local team, and set deliberately small initial targets so we could learn fast.</p>
-        <p>Alongside the launches, I built a sandbox from scratch. I hired testers, wrote the end-to-end playbook, and made the case that "tested" had to mean happy and unhappy paths. The wallet launch proved it: we caught OTP failures, card-activation friction, and a gap where a scanned ticket could be cashed twice, all before a live customer was touched.</p>
-      </details>
-    </article>
-    <article class="case" tabindex="-1">
-      <p class="meta">Salesforce · Operating rhythm · 2024 – 2025</p>
-      <h3>Turning a contentious QBR into a forum for decisions</h3>
-      <div class="tags" style="margin-bottom:12px"><span class="tag">Operating rhythm</span><span class="tag">Exec comms</span><span class="tag">Sales ops</span></div>
-      <p class="result"><strong>Result:</strong> By the second review, the conversation moved from data disputes to pipeline decisions. A late-quarter push delivered about a 5% sales uplift, and my analyst earned a promotion.</p>
-      <details><summary>Read the story</summary>
-        <p>As Chief of Staff to a Sales SVP, I inherited business reviews where half of every session was spent arguing about whether the numbers were right. I added a pre-read layer: before every review, I walked the SVP and her AVPs through the data one-on-one so they could question it before the room filled up. Relationship first, then rigor.</p>
-        <p>When year-over-year analysis showed we were about $10M behind with a quarter to go, I raised it early and built the recovery plan with product marketing: bundles, rep playbooks and targeted incentive periods.</p>
-      </details>
-    </article>
-    <article class="case" tabindex="-1">
-      <p class="meta">Uber · Partnerships · 2023 – 2024</p>
-      <h3>Building an e-bike battery safety program from zero</h3>
-      <div class="tags" style="margin-bottom:12px"><span class="tag">Partnerships</span><span class="tag">Deal structuring</span><span class="tag">0→1 program</span></div>
-      <p class="result"><strong>Result:</strong> About 300 couriers enrolled against 100 bikes, fully used within weeks with a waitlist. The program kept running after my role ended.</p>
-      <details><summary>Read the story</summary>
-        <p>In 2023 a wave of e-bike battery fires in New York put pressure on Uber to do more for couriers. With about $100K and a mandate to move quickly without locking Uber in, I selected a certified partner, structured the deal (one-year term, exit at any time, 10–20% discount, net-90 invoicing, joint-statement rights), deployed the fund across battery swaps, charging and bikes, defined the KPIs, and handed it to operations.</p>
-        <p>Separately, I took a Portland airport shuttle from concept to first ride in under three months.</p>
-      </details>
-    </article>
-    <article class="case" tabindex="-1">
-      <p class="meta">Accenture · Product delivery · 2018 – 2020</p>
-      <h3>Shipping a sales enablement tool in half the usual time</h3>
-      <div class="tags" style="margin-bottom:12px"><span class="tag">Product management</span><span class="tag">MVP scoping</span></div>
-      <p class="result"><strong>Result:</strong> Deployed in about six months against a typical nine to twelve, with the next release already defined.</p>
-      <details><summary>Read the story</summary>
-        <p>I was the product manager replacing a clunky legacy tool for a large pharmaceutical client, leading four to five offshore engineers and client stakeholders. I mapped the customer journey with reps, wrote the requirements, ran standups, and scoped the MVP on one rule: everything on the end-to-end flow ships first; everything else goes to the roadmap.</p>
-      </details>
-    </article>
-    <article class="case" tabindex="-1">
-      <p class="meta">Accenture · Procurement strategy · 2018 – 2020</p>
-      <h3>Running vendor selection for MBTA paratransit routing</h3>
-      <div class="tags" style="margin-bottom:12px"><span class="tag">Procurement</span><span class="tag">Vendor evaluation</span><span class="tag">Public sector</span></div>
-      <p class="result"><strong>Result:</strong> Vendor selected in 10 to 12 weeks, with $55M+ in projected five-year savings versus the status quo.</p>
-      <details><summary>Read the story</summary>
-        <p>I defined requirements with the paratransit team, issued an RFI that drew six to eight vendors, shortlisted three to four, ran interviews and hands-on assessments, and built an evaluation model scoring each vendor against requirements, terms and the status-quo budget.</p>
-      </details>
-    </article>
-  </div>
-  </div>
-  <div class="dots" id="dots"></div>
-  <p style="margin-top:28px"><a class="btn ghost" href="portfolio.html">See my product portfolio →</a></p>
-
-</div></section>
-
-
-
-
-<!-- PATH -->
-<section id="path"><div class="wrap">
-  <span class="eyebrow">Path</span>
-  <h2>A non-linear path, on purpose</h2>
-  <p class="sub">My career zigzags between research, product, strategy and operations. Each move added a lens, and I use all of them now.</p>
-  <div class="legend"><span class="lr">Research</span><span class="lp">Product</span><span class="ls">Strategy</span><span class="lo">Operations</span></div>
-  <div class="track-wrap" tabindex="0" aria-label="Career timeline, scrolls sideways">
-    <div class="track" id="track">
-      <svg viewBox="0 0 1560 110" aria-hidden="true"><path class="draw" d="M0 25 L130 25 C260.0 25 260.0 85 390 85 C520.0 85 520.0 25 650 25 C780.0 25 780.0 85 910 85 C1040.0 85 1040.0 25 1170 25 C1300.0 25 1300.0 85 1430 85 L1560 85" fill="none" stroke="#85ced1" stroke-width="6" stroke-linecap="round"/></svg>
-      <ol class="stops">
-      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when">2012 – 2016</span><h3>Harvard</h3><p class="role">BA, Sociology &amp; African American Studies</p><div class="lens"><span class="lr">Research</span></div><p>Learned to watch how people actually behave, and to ask why.</p></li>
-      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2016 – 2020</span><h3>Accenture</h3><p class="role">Analyst to Consultant · Boston</p><div class="lens"><span class="lp">Product</span><span class="ls">Strategy</span><span class="lo">Ops</span></div><p>Shipped my first product and ran a $55M+ procurement.</p></li>
-      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when">2020 – 2022</span><h3>Wharton</h3><p class="role">MBA, Applied Consumer Behavior</p><div class="lens"><span class="ls">Strategy</span><span class="lr">Research</span></div><p>Stepped back to study why people buy, and what I wanted next.</p></li>
-      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2022 – 2024</span><h3>Uber</h3><p class="role">Business Development &amp; Membership Strategy</p><div class="lens"><span class="ls">Strategy</span></div><p>Structured partnerships and launched two programs from zero.</p></li>
-      <li class="stop up"><div class="pin"><span class="dot"></span></div><span class="when">2024 – 2025</span><h3>Salesforce</h3><p class="role">Chief of Staff to SVP, Sales</p><div class="lens"><span class="lo">Ops</span></div><p>Ran the operating rhythm of a large sales org.</p></li>
-      <li class="stop down"><div class="pin"><span class="dot"></span></div><span class="when">2025 – now</span><h3>Nclusion</h3><p class="role">Product Strategy &amp; Operations, GTM</p><div class="lens"><span class="lp">Product</span><span class="lo">Ops</span></div><p>Put it all together: four 0→1 launches in a new market.</p></li>
-      </ol>
-    </div>
-  </div>
-  <div class="carry">
-    <blockquote>Sociology taught me to watch people. Consulting taught me to structure the problem. Operations taught me to make it stick.</blockquote>
+  <div class="me">
+    <img src="images/drawing-grad-face.webp" alt="Pen-and-ink drawing of Vanessa smiling" width="300" height="300" loading="lazy">
     <div>
-      <h3 style="margin-bottom:14px">How I work</h3>
-      <div class="tags">
-        <span class="tag">0→1 launches</span><span class="tag">Operating rhythms &amp; OKRs</span><span class="tag">Executive communications</span>
-        <span class="tag">Cross-functional leadership</span><span class="tag">Partnerships &amp; deal structuring</span><span class="tag">Requirements &amp; prioritization</span>
-        <span class="tag">KPI dashboards &amp; analytics</span><span class="tag">Change management</span><span class="tag">Frontier-market delivery</span>
-        <span class="tag">SQL · Excel · JIRA</span><span class="tag">AI &amp; automation</span><span class="tag">English · French · Haitian Creole</span>
-      </div>
+      <h3 class="h3big">A little about me</h3>
+      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and earn a master's degree. I love people and I'm endlessly curious about what makes them tick. Outside of work, you'll find me drawing, writing on <a href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener">Substack</a>, or off on a solo trip somewhere new.</p>
+      <a class="more" href="about.html">More about me →</a>
     </div>
+  </div>
+  <div class="explore">
+    <a href="work.html"><b>Work →</b><span>What I've done, case studies and my non-linear path.</span></a>
+    <a href="portfolio.html"><b>Portfolio →</b><span>Frameworks, PRDs and launch plans, in detail.</span></a>
+    <a href="about.html"><b>About →</b><span>Who I am outside the job title.</span></a>
+    <a href="mentorship.html"><b>Mentorship →</b><span>Ask for a chat. I make time every month.</span></a>
   </div>
 </div></section>
 
-<!-- PROJECTS -->
-<section id="projects"><span class="deco" style="--c:var(--aqua)" aria-hidden="true"></span><div class="wrap">
-  <span class="eyebrow">Projects</span>
-  <h2>Things I've built</h2>
-  <div class="carhead">
-    <p class="sub" style="margin:0">Interactive tools I make on my own time, to test product ideas I care about.</p>
-    <div class="arrows"><button id="pprev" aria-label="Previous project">←</button><button id="pnext" aria-label="Next project">→</button></div>
-  </div>
-  <div class="car" id="pcar" tabindex="0" aria-label="Things I've built">
-    <article class="case">
-      <span class="status">Live · 2026</span>
-      <h3>Orbit: a map of your people</h3>
-      <p>A contact list tells you who you know. Orbit shows you everyone at once, and where they are: each person at their real distance and direction from you, colored by closeness from family to acquaintance.</p>
-      <details><summary>Product decisions</summary>
-        <p><b>What I was testing:</b> whether seeing your whole network at once brings back people you'd forgotten.</p>
-        <ul>
-          <li>Acquaintances get their own tier, because they often open new doors and are the easiest to forget.</li>
-          <li>Real geography, so you can see who's in the city you're targeting.</li>
-          <li>Example data loads so nobody starts with an empty map.</li>
-          <li>Private by default: the map lives in your browser.</li>
-        </ul>
-        <p><b>Next:</b> a "last in touch" date, to see whether the map leads to action, and a phone layout.</p>
-      </details>
-      <div class="tags" style="margin-top:14px"><span class="tag">D3.js</span><span class="tag">JavaScript</span></div>
-      <p class="go"><a href="orbit-relationship-map.html">Open Orbit →</a></p>
-    </article>
-    <article class="case">
-      <span class="status">Live · 2026</span>
-      <h3>Facet: an interactive style workbook</h3>
-      <p>Most style tools hand you a label. Facet starts from the opposite idea: you're several people, and your closet should dress the ones you actually live as. It's an eight-step workbook with a companion guide, The Edit.</p>
-      <details><summary>Product decisions</summary>
-        <p><b>What I was testing:</b> whether structure can slow down a decision people usually make on impulse.</p>
-        <ul>
-          <li>Your real week drives everything: the closet chart, the shopping list and the budget.</li>
-          <li>AI is a layer, not a dependency. The Edit works on its own.</li>
-          <li>Your data stays in your browser, with save and restore instead of accounts.</li>
-        </ul>
-        <p><b>Next:</b> find where people drop off, and measure success as buying fewer things and wearing more of them.</p>
-      </details>
-      <div class="tags" style="margin-top:14px"><span class="tag">HTML</span><span class="tag">JavaScript</span></div>
-      <p class="go"><a href="facet/">Open the workbook →</a><a href="facet/guide.html">Jump into the guide →</a></p>
-    </article>
-    <article class="case soon"><span class="status">More to come</span><h3>The next experiment</h3><p>I'm always building something. The next tool will land here.</p></article>
-  </div>
-  <div class="dots" id="pdots"></div>
-</div></section>
 
 
 
@@ -550,12 +415,12 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
     window.addEventListener('resize', update);
     update();
   };
-  carousel('car', 'prev', 'next', 'dots');
-  carousel('pcar', 'pprev', 'pnext', 'pdots');
+  if (document.getElementById('car')) carousel('car', 'prev', 'next', 'dots');
+  if (document.getElementById('pcar')) carousel('pcar', 'pprev', 'pnext', 'pdots');
 
   const track = document.getElementById('track');
-  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { track.classList.add('on'); io.disconnect(); } }, { threshold: 0.3 });
-  io.observe(track);
+  if (track) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { track.classList.add('on'); io.disconnect(); } }, { threshold: 0.3 });
+  io.observe(track); }
 }
 </script>
 </body>
