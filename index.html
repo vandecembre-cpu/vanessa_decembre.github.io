@@ -250,6 +250,16 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 .me p{color:var(--ink2);margin-bottom:10px}
 .me .more{font-weight:700;color:var(--aqua-deep);text-decoration:none}
 @media (max-width:520px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:96px;height:96px}}
+.hero .hi{font-size:18px;font-weight:700;color:var(--aqua-deep);margin-bottom:12px}
+.hero h1.headline{font-size:clamp(32px,3.9vw,48px);line-height:1.06;letter-spacing:-0.03em;margin-bottom:18px}
+.hero .cred{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:16px;max-width:560px}
+.usp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 24px}
+.track-card{border-top:3px solid var(--aqua);padding-top:16px}.track-card+.track-card{border-top-color:var(--coral)}
+.track-card .num{font-weight:800;color:var(--aqua-deep);font-size:14px}
+.track-card h3{font-size:19px;margin:4px 0 8px}.track-card .for{font-weight:600;color:var(--ink);font-size:16px;margin-bottom:8px}
+.track-card p{color:var(--ink2);font-size:16px}
+@media (max-width:860px){.usp,.tracks{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -270,12 +280,12 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <div class="hero"><div class="wrap">
   <div>
-    <h1>Hi, I'm Vanessa.</h1>
-    <p class="lede">I solve hard, messy problems with founders.</p>
-    <p class="day">I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>. I take an idea that's still a bit in the clouds and turn it into a plan someone can act on, then stay in it until it's done.</p>
+    <p class="hi">Hi, I'm Vanessa.</p>
+    <h1 class="headline">I turn high-stakes bets into repeatable revenue and the operating systems behind it.</h1>
+    <p class="cred">Product, Strategy &amp; Operations Leader | Former Uber, Salesforce &amp; Accenture | Harvard A.B., Wharton MBA</p>
+    <p class="day">Most strategists stop at the slide deck. I bridge executive vision and ground-level execution—building the AI prototypes, GTM playbooks, and operating systems so growth-stage teams stop stalling and start shipping.</p>
     <div class="btns">
-      <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
-      <a class="btn ghost" href="#work">What I offer</a>
+      <a class="btn mail" href="#connect" data-s="Work with me">Work With Me</a>
     </div>
     <div class="socials">
       <a href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -299,24 +309,25 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <!-- WORK ABOUT -->
 <section id="work"><div class="wrap">
-  <span class="eyebrow">What I do</span>
-  <h2>What I offer</h2>
+  <span class="eyebrow">How I solve it</span>
+  <h2>From Ambiguity to Operating Rhythm</h2>
   <div class="pitch">
-    <p class="sub">There's always a problem to solve, and I get real satisfaction from helping people and organizations move the needle, whatever their domain.</p>
-    <p>I'm at my best when an idea is still abstract, a bit in the clouds, and needs to become a plan someone can act on. I find the hard problem, build the structure around it, and keep the people steady while we get it done. Most problems have people in them, and I'm good at both sides.</p>
-    <p>I work with a lot of ownership. I have a strong view of what good looks like, and I don't do anything halfway. If you want someone who'll think it through with you and stay in it until it's done, I'm a good fit.</p>
+    <p class="sub">Growth-stage companies rarely fail from a lack of ideas; they stall when cross-functional friction, messy data, and broken handoffs slow down execution. Whether stepping in as a Chief of Staff / BizOps Leader or a Fractional Advisor, I bring order to high-stakes initiatives through a clear, repeatable mechanism:</p>
+  </div>
+  <div class="usp">
+    <div class="pill lp"><h3>Diagnose with Ground-Truth Data</h3><p>I cut through noise by synthesizing analytics, customer feedback, and market realities into clear go/no-go recommendations for C-suite leaders.</p></div>
+    <div class="pill ls"><h3>Prototype &amp; Build the Infrastructure</h3><p>Instead of handing off abstract frameworks, I build the actual PRDs, AI-powered workflows, KPI dashboards, and SOPs teams need to move fast.</p></div>
+    <div class="pill lo"><h3>Align Product, Sales &amp; GTM</h3><p>Drawing on experience driving 5% sales uplift at Salesforce, scaling Uber One ARR, and launching 0→1 financial products in frontier markets, I get product and revenue teams rowing in the same direction.</p></div>
   </div>
 
   <div class="together">
-    <h3 class="h3big">How we'd work together</h3>
-    <ol class="steps">
-      <li><b>Talk</b><span>We start with a 30-minute conversation to find one narrow problem.</span></li>
-      <li><b>Scope</b><span>After we talk, I'll send you a scope within a couple of days.</span></li>
-      <li><b>A quarter</b><span>Then we spend a quarter on it. I take it apart, we fix it, and I leave your team in a better place.</span></li>
-    </ol>
-    <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
+    <h3 class="h3big">How We Can Work Together</h3>
+    <div class="tracks">
+      <div class="track-card"><span class="num">1</span><h3>Fractional Strategy &amp; Operations Advisory</h3><p class="for">For founders and executives navigating an inflection point.</p><p>I partner with leadership teams on high-priority initiatives—such as GTM launches, new market entry, membership/monetization strategy, and AI workflow integration—to design and ship the operating model from scratch.</p></div>
+      <div class="track-card"><span class="num">2</span><h3>Executive Leadership (Chief of Staff / VP &amp; Director of BizOps &amp; Strategy)</h3><p class="for">For growth-stage organizations ready for a full-time operator who turns CEO priorities into shipped outcomes.</p><p>I act as a strategic partner to the CEO or SVP, owning cross-functional priority initiatives, establishing executive operating rhythms, and turning complex product and commercial bets into measurable outcomes.</p></div>
+    </div>
+    <a class="btn mail" href="#connect" data-s="Work with me">Work With Me</a>
   </div>
-
 
   <div class="me">
     <img src="images/drawing-grad-face.webp" alt="Pen-and-ink drawing of Vanessa smiling" width="300" height="300" loading="lazy">
