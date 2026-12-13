@@ -250,6 +250,24 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 .me p{color:var(--ink2);margin-bottom:10px}
 .me .more{font-weight:700;color:var(--aqua-deep);text-decoration:none}
 @media (max-width:520px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:96px;height:96px}}
+.hero .hi{font-size:18px;font-weight:700;color:var(--aqua-deep);margin-bottom:12px}
+.hero h1.headline{font-size:clamp(32px,3.9vw,48px);line-height:1.06;letter-spacing:-0.03em;margin-bottom:18px}
+.hero .cred{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:16px;max-width:560px}
+.usp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 24px}
+.track-card{border-top:3px solid var(--aqua);padding-top:16px}.track-card+.track-card{border-top-color:var(--coral)}
+.track-card .num{font-weight:800;color:var(--aqua-deep);font-size:14px}
+.track-card h3{font-size:19px;margin:4px 0 8px}.track-card .for{font-weight:600;color:var(--ink);font-size:16px;margin-bottom:8px}
+.track-card p{color:var(--ink2);font-size:16px}
+@media (max-width:860px){.usp,.tracks{grid-template-columns:minmax(0,1fr)}}
+.fw{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.fw li{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--aqua);border-radius:18px;padding:18px}
+.fw li:nth-child(2){border-top-color:var(--coral)}.fw li:nth-child(3){border-top-color:var(--aqua-deep)}.fw li:nth-child(4){border-top-color:var(--coral)}.fw li:nth-child(5){border-top-color:var(--ink)}
+.fw .n{font-size:13px;font-weight:800;color:var(--aqua-deep)}
+.fw h3{font-size:17px;margin:6px 0 8px}.fw p{font-size:15px;color:var(--ink2);margin:0}
+.proof{margin-top:18px;color:var(--ink2);max-width:860px}.proof a{font-weight:700;color:var(--aqua-deep);text-decoration:none}
+@media (max-width:1000px){.fw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fw{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -270,12 +288,12 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <div class="hero"><div class="wrap">
   <div>
-    <h1>Hi, I'm Vanessa.</h1>
-    <p class="lede">I solve hard, messy problems with founders.</p>
-    <p class="day">I lead <span class="k k1">product</span>, <span class="k k2">strategy</span> and <span class="k k3">operations</span>. I take an idea that's still a bit in the clouds and turn it into a plan someone can act on, then stay in it until it's done.</p>
+    <p class="hi">Hi, I'm Vanessa.</p>
+    <h1 class="headline">I turn high-stakes bets into revenue and the operating systems behind it.</h1>
+    <p class="cred">Product, Strategy &amp; Operations Leader | Former Uber, Salesforce &amp; Accenture | Harvard A.B., Wharton MBA</p>
+    <p class="day">Most strategists stop at the slide deck. I build what comes next: the AI prototypes, GTM playbooks and operating systems that get growth-stage teams shipping.</p>
     <div class="btns">
-      <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
-      <a class="btn ghost" href="#work">What I offer</a>
+      <a class="btn mail" href="#connect" data-s="Work with me">Work With Me</a>
     </div>
     <div class="socials">
       <a href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -299,30 +317,34 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 
 <!-- WORK ABOUT -->
 <section id="work"><div class="wrap">
-  <span class="eyebrow">What I do</span>
-  <h2>What I offer</h2>
+  <span class="eyebrow">How I solve it</span>
+  <h2>From Ambiguity to Operating Rhythm</h2>
   <div class="pitch">
-    <p class="sub">There's always a problem to solve, and I get real satisfaction from helping people and organizations move the needle, whatever their domain.</p>
-    <p>I'm at my best when an idea is still abstract, a bit in the clouds, and needs to become a plan someone can act on. I find the hard problem, build the structure around it, and keep the people steady while we get it done. Most problems have people in them, and I'm good at both sides.</p>
-    <p>I work with a lot of ownership. I have a strong view of what good looks like, and I don't do anything halfway. If you want someone who'll think it through with you and stay in it until it's done, I'm a good fit.</p>
+    <p class="sub">Growth-stage companies rarely run out of ideas. They stall on friction, messy data and broken handoffs. Full-time or fractional, I bring order with the same five steps:</p>
   </div>
+  <ol class="fw">
+    <li><span class="n">01</span><h3>Diagnose</h3><p>Turn data, customer feedback and field reality into a clear go/no-go.</p></li>
+    <li><span class="n">02</span><h3>Define "ready"</h3><p>Shared stages, gates and owners, so every team means the same thing by "launch."</p></li>
+    <li><span class="n">03</span><h3>Build</h3><p>The processes, PRDs, AI workflows, dashboards and SOPs teams run on.</p></li>
+    <li><span class="n">04</span><h3>Prove it in stages</h3><p>One cohort at a time. Each gate ends in progress, iterate, rethink or stop.</p></li>
+    <li><span class="n">05</span><h3>Hand it off</h3><p>Playbooks, training and a team that keeps it running after I step back.</p></li>
+  </ol>
+  <p class="proof"><b>Where I've run it:</b> a 5% sales uplift at Salesforce, Uber One ARR growth, and 0→1 financial products in frontier markets. <a href="portfolio.html#gates">See it in my portfolio →</a></p>
 
   <div class="together">
-    <h3 class="h3big">How we'd work together</h3>
-    <ol class="steps">
-      <li><b>Talk</b><span>We start with a 30-minute conversation to find one narrow problem.</span></li>
-      <li><b>Scope</b><span>After we talk, I'll send you a scope within a couple of days.</span></li>
-      <li><b>A quarter</b><span>Then we spend a quarter on it. I take it apart, we fix it, and I leave your team in a better place.</span></li>
-    </ol>
-    <a class="btn mail" href="#connect" data-s="Let's talk">Start with a conversation</a>
+    <h3 class="h3big">Two ways to work together</h3>
+    <div class="tracks">
+      <div class="track-card"><span class="num">1</span><h3>Fractional advisory</h3><p class="for">For founders and executives at an inflection point.</p><p>I take on one high-priority initiative, like a GTM launch, new market, monetization or AI workflows, and design and ship the operating model.</p></div>
+      <div class="track-card"><span class="num">2</span><h3>Full-time: Chief of Staff or Director of BizOps &amp; Strategy</h3><p class="for">For growth-stage teams that want an operator who turns CEO priorities into shipped outcomes.</p><p>I partner with the CEO or SVP, own cross-functional priorities, set the operating rhythm and turn big bets into measurable results.</p></div>
+    </div>
+    <a class="btn mail" href="#connect" data-s="Work with me">Work With Me</a>
   </div>
-
 
   <div class="me">
     <img src="images/drawing-grad-face.webp" alt="Pen-and-ink drawing of Vanessa smiling" width="300" height="300" loading="lazy">
     <div>
       <h3 class="h3big">A little about me</h3>
-      <p>I'm a New Yorker, the child of an immigrant, and the first in my family to go to college and earn a master's degree. I love people and I'm endlessly curious about what makes them tick. Outside of work, you'll find me drawing, writing on <a href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener">Substack</a>, or off on a solo trip somewhere new.</p>
+      <p>I'm a New Yorker, raised by a single mother from Haiti who hustled her way through life to support the people around her. I carry that hustle with me. I'm the first in my family with a college and master's degree, and endlessly curious about people. Off the clock, I'm drawing, writing on <a href="https://vanessadecembre.substack.com/" target="_blank" rel="noopener">Substack</a>, or off on a solo trip somewhere new.</p>
       <a class="more" href="about.html">More about me →</a>
     </div>
   </div>
@@ -341,7 +363,7 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 <section id="connect" class="connect"><div class="wrap">
   <span class="eyebrow">Let's connect</span>
   <h2><span class="star" aria-hidden="true">✦</span> Let's build something<i>.</i> <span class="star s2" aria-hidden="true">✦</span></h2>
-  <p class="sub">I'm exploring product strategy, business operations and Chief of Staff roles, especially with teams building or expanding into new markets. I love meeting new people and having interesting conversations, so let's connect.</p>
+  <p class="sub">I love meeting new people and having interesting conversations, so let's connect.</p>
   <div class="btns">
     <a class="btn mail" href="#connect">Email me</a>
     <a class="btn ghost" href="https://www.linkedin.com/in/vanessa-decembre/" target="_blank" rel="noopener">LinkedIn</a>
