@@ -260,6 +260,14 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
 .track-card h3{font-size:19px;margin:4px 0 8px}.track-card .for{font-weight:600;color:var(--ink);font-size:16px;margin-bottom:8px}
 .track-card p{color:var(--ink2);font-size:16px}
 @media (max-width:860px){.usp,.tracks{grid-template-columns:minmax(0,1fr)}}
+.fw{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.fw li{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--aqua);border-radius:18px;padding:18px}
+.fw li:nth-child(2){border-top-color:var(--coral)}.fw li:nth-child(3){border-top-color:var(--aqua-deep)}.fw li:nth-child(4){border-top-color:var(--coral)}.fw li:nth-child(5){border-top-color:var(--ink)}
+.fw .n{font-size:13px;font-weight:800;color:var(--aqua-deep)}
+.fw h3{font-size:17px;margin:6px 0 8px}.fw p{font-size:15px;color:var(--ink2);margin:0}
+.proof{margin-top:18px;color:var(--ink2);max-width:860px}.proof a{font-weight:700;color:var(--aqua-deep);text-decoration:none}
+@media (max-width:1000px){.fw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fw{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -312,13 +320,16 @@ footer em{font-style:normal;font-weight:700;color:var(--ink2)}
   <span class="eyebrow">How I solve it</span>
   <h2>From Ambiguity to Operating Rhythm</h2>
   <div class="pitch">
-    <p class="sub">Growth-stage companies rarely fail from a lack of ideas; they stall when cross-functional friction, messy data, and broken handoffs slow down execution. Whether stepping in as a Chief of Staff / BizOps Leader or a Fractional Advisor, I bring order to high-stakes initiatives through a clear, repeatable mechanism:</p>
+    <p class="sub">Growth-stage companies rarely fail from a lack of ideas; they stall when cross-functional friction, messy data, and broken handoffs slow down execution. Whether stepping in as a Chief of Staff / BizOps Leader or a Fractional Advisor, I bring order to high-stakes initiatives through the same five-step framework every time:</p>
   </div>
-  <div class="usp">
-    <div class="pill lp"><h3>Diagnose with Ground-Truth Data</h3><p>I cut through noise by synthesizing analytics, customer feedback, and market realities into clear go/no-go recommendations for C-suite leaders.</p></div>
-    <div class="pill ls"><h3>Prototype &amp; Build the Infrastructure</h3><p>Instead of handing off abstract frameworks, I build the actual PRDs, AI-powered workflows, KPI dashboards, and SOPs teams need to move fast.</p></div>
-    <div class="pill lo"><h3>Align Product, Sales &amp; GTM</h3><p>Drawing on experience driving 5% sales uplift at Salesforce, scaling Uber One ARR, and launching 0→1 financial products in frontier markets, I get product and revenue teams rowing in the same direction.</p></div>
-  </div>
+  <ol class="fw">
+    <li><span class="n">01</span><h3>Diagnose with ground-truth data</h3><p>I synthesize analytics, customer feedback and what's happening in the field into a clear go/no-go recommendation for leadership.</p></li>
+    <li><span class="n">02</span><h3>Define what "ready" means</h3><p>Shared stages, gates and owners, so product, ops, finance and leadership stop arguing about words like MVP, pilot and launch.</p></li>
+    <li><span class="n">03</span><h3>Build the infrastructure</h3><p>Not a slide deck: the PRDs, AI-powered workflows, KPI dashboards and SOPs the team actually runs on.</p></li>
+    <li><span class="n">04</span><h3>Prove it in stages</h3><p>Widen exposure one cohort at a time. Every gate ends in one of four calls: progress, iterate, rethink or stop.</p></li>
+    <li><span class="n">05</span><h3>Hand it off to run</h3><p>Playbooks, training and the people I hire and develop, so the system keeps working after I step back.</p></li>
+  </ol>
+  <p class="proof"><b>Where I've run it:</b> driving a 5% sales uplift at Salesforce, scaling Uber One ARR, and launching 0→1 financial products in frontier markets. <a href="portfolio.html#gates">See the framework in my portfolio →</a></p>
 
   <div class="together">
     <h3 class="h3big">How We Can Work Together</h3>
